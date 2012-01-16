@@ -1,0 +1,17 @@
+Configuration
+=====
+
+If you've installed diamond via a package, a example configuration file is /etc/diamond/diamond.cfg.example.
+Please copy this to /etc/diamond/diamond.cfg and configure at will. By default, diamond
+will push to a graphite server host "graphite". You should probably change this to point to your own graphite server.
+
+Other configuration should not be necessary.
+
+By default diamond publishes metrics using the following form:
+
+    systems.<hostname>.<metrics>.<metric>
+
+You can override the "systems" portion of the metric path by changing the "path_prefix" setting in the configuration file.
+
+Collectors that require extra configuration settings will have a configuration file with defaults located in the collectors_path/collector/collector.conf file.
+To change the settings, please copy this file to collectors_config_path and change. This way, if future changes to the module change or add settings, your overrides will be preserved.
