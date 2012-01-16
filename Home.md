@@ -2,7 +2,7 @@ Diamond is a python daemon that collects system metrics and publishes them to Gr
 It is capable of collecting cpu, memory, network, i/o, load and disk metrics.  Additionally,
 it features an API for implementing custom collectors for gathering metrics from almost any source.
 
-## [Installation and requirements](Installation)
+## [Installation and requirements](wiki/Installation)
 ## [Usage](Usage)
 ## [Configuration](Configuration)
 ## [Contributors](Contributors)
