@@ -5,6 +5,6 @@ VMStatCollector
 
 #### Options
 
- *  [Generic Options](wiki/Configuration)
+ *  [Generic Options](Configuration)
 
 #### Example Output

@@ -9,7 +9,7 @@ The SNMPInterfaceCollector is designed for collecting interface data from remote
 
 #### Options
 
- *  [Generic Options](wiki/Configuration)
+ *  [Generic Options](Configuration)
 
 #### Example Output
 
