@@ -6,7 +6,7 @@ it features an API for implementing custom collectors for gathering metrics from
 
 ## [Installation and requirements](wiki/Installation)
 ## [Usage](wiki/Usage)
-## [Configuration](Configuration)
+## [Configuration](wiki/Configuration)
 ## [Contributors](wiki/Contributors)
 
 ====
@@ -17,6 +17,7 @@ it features an API for implementing custom collectors for gathering metrics from
 - [GraphiteHandler](wiki/handler-GraphiteHandler)
 - [GraphitePickleHandler](wiki/handler-GraphitePickleHandler)
 - [NullHandler](wiki/handler-NullHandler)
+- [MysqlHandler](wiki/handler-MysqlHandler)
 
 ====
 
@@ -30,12 +31,14 @@ it features an API for implementing custom collectors for gathering metrics from
 - [HttpdCollector](wiki/collectors-HttpdCollector)
 - [InterruptCollector](wiki/collectors-InterruptCollector)
 - [LoadAverageCollector](wiki/collectors-LoadAverageCollector)
+- [MemcachedCollector](wiki/collectors-MemcachedCollector)
 - [MemoryCollector](wiki/collectors-MemoryCollector)
 - [MongoDBCollector](wiki/collectors-MongoDBCollector)
 - [MySQLCollector](wiki/collectors-MySQLCollector)
 - [NetworkCollector](wiki/collectors-NetworkCollector)
 - [NginxCollector](wiki/collectors-NginxCollector)
 - [PingCollector](wiki/collectors-PingCollector)
+- [RabbitMQCollector](wiki/collectors-RabbitMQCollector)
 - [SNMPCollector](wiki/collectors-SNMPCollector)
 - [SNMPInterfaceCollector](wiki/collectors-SNMPInterfaceCollector)
 - [SmartCollector](wiki/collectors-SmartCollector)

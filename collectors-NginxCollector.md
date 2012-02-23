@@ -3,9 +3,14 @@ NginxCollector
 
 #### Dependencies
 
+ * urllib2
+
 #### Options
 
- *  [Generic Options](Configuration)
+ * [Generic Options](Configuration)
+ * req_host
+ * req_port
+ * req_path
 
 #### Example Output
 

@@ -8,5 +8,7 @@ SNMPCollector
 #### Options
 
  *  [Generic Options](Configuration)
+ * timeout
+ * retries
 
 #### Example Output

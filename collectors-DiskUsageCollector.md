@@ -2,6 +2,8 @@ DiskUsageCollector
 =====
 
 #### Dependencies
+ 
+ * /proc/diskstats
 
 #### Options
 

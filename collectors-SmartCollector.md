@@ -8,5 +8,6 @@ SmartCollector
 #### Options
 
  *  [Generic Options](Configuration)
+ * devices - device regex to collect stats on
 
 #### Example Output

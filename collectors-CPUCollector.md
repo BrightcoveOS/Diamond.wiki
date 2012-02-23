@@ -3,6 +3,8 @@ CPUCollector
 
 #### Dependencies
 
+ * /proc/stat
+
 #### Options
 
  *  [Generic Options](Configuration)

@@ -3,6 +3,8 @@ ExampleCollector
 
 #### Dependencies
 
+ * None
+
 #### Options
 
  *  [Generic Options](Configuration)

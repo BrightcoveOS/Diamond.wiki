@@ -3,10 +3,11 @@ MongoDBCollector
 
 #### Dependencies
 
--   pymongo
+ * pymongo
 
 #### Options
 
- *  [Generic Options](Configuration)
+ * [Generic Options](Configuration)
+ * host - Host to connect to
 
 #### Example Output
