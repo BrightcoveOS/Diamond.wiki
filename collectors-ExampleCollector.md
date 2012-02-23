@@ -3,6 +3,12 @@ ExampleCollector
 
 #### Dependencies
 
+#### Options
+
+ *  [Generic Options](wiki/Configuration)
+
+#### Example Output
+
 #### Customizing a collector
 
 Diamond collectors run within the diamond process and collect metrics that can be published to a graphite server.

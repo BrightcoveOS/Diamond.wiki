@@ -3,6 +3,12 @@ NginxCollector
 
 #### Dependencies
 
+#### Options
+
+ *  [Generic Options](wiki/Configuration)
+
+#### Example Output
+
 #### Usage
 
 To enable the nginx status page to work with defaults,
