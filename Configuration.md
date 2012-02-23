@@ -15,3 +15,16 @@ You can override the "systems" portion of the metric path by changing the "path_
 
 Collectors that require extra configuration settings will have a configuration file with defaults located in the collectors_path/collector/collector.conf file.
 To change the settings, please copy this file to collectors_config_path and change. This way, if future changes to the module change or add settings, your overrides will be preserved.
+
+Settings
+=====
+
+Every collector has some default options
+
+ * enabled          - True or False - Run this collector?
+ * path_prefix      - Base path to put all metrics
+ * path             - Path on the tree to place the metrics
+ * interval         - Default Poll Interval (seconds)
+ * splay            - Default splay time (seconds)
+ * method           - Threading model to use, Sequential or Threaded
+ * byte_unit        - List of units to convert bit/byte numeric types to. Defaults to bytes
