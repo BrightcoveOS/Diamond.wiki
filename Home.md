@@ -8,6 +8,7 @@ it features an API for implementing custom collectors for gathering metrics from
 ## [Usage](wiki/Usage)
 ## [Configuration](wiki/Configuration)
 ## [Contributors](wiki/Contributors)
+## [Coding Standards](wiki/CodingStandards)
 
 ====
 
