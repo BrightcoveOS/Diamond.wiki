@@ -28,3 +28,9 @@ Every collector has some default options
  * splay            - Default splay time (seconds)
  * method           - Threading model to use, Sequential or Threaded
  * byte_unit        - List of units to convert bit/byte numeric types to. Defaults to bytes
+ * hostname         - Hardcode an hostname rather then finding one
+ * hostname_method  - Change the method to find the hostname. Valid options are
+   * fqdn_short  = Default. Similar to hostname -s
+   * fqdn_rev    = hostname in reverse (com.example.www)
+   * uname_short = Similar to uname -n, but only the first part
+   * uname_rev   = uname -r in reverse (com.example.www)

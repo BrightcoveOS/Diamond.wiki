@@ -23,6 +23,7 @@ it features an API for implementing custom collectors for gathering metrics from
 ====
 
 ## Collectors
+- [ConnTrackCollector](wiki/collectors-ConnTrackCollector)
 - [CPUCollector](wiki/collectors-CPUCollector)
 - [DiskSpaceCollector](wiki/collectors-DiskSpaceCollector)
 - [DiskUsageCollector](wiki/collectors-DiskUsageCollector)
@@ -47,3 +48,4 @@ it features an API for implementing custom collectors for gathering metrics from
 - [TCPCollector](wiki/collectors-TCPCollector)
 - [UserScriptsCollector](wiki/collectors-UserScriptsCollector)
 - [VMStatCollector](wiki/collectors-VMStatCollector)
+- [VarnishCollector](wiki/collectors-VarnishCollector)
