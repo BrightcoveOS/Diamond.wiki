@@ -9,7 +9,7 @@ MemcachedCollector
 
  * [Generic Options](Configuration)
  * publish - Which rows of 'status' you would like to publish. telnet host port' and type stats and hit enter to see the list of possibilities. Leave unset to publish all.
- * hosts - List of hosts to collecto
+ * hosts - List of hosts to collect
    * id - The name of the host
      * host - Host to gather stats for
      * port - Telnet interface port
@@ -18,6 +18,7 @@ MemcachedCollector
 
 diamond.conf
 
+```
     [[MemcachedCollector]]
     enabled = True
     
@@ -26,6 +27,7 @@ diamond.conf
     [[[[app-1]]]
     host = localhost
     port = 11211
+```
 
 Repeat the app-1 block as many times as needed for different host/port combos
 
@@ -33,6 +35,7 @@ Repeat the app-1 block as many times as needed for different host/port combos
 
 All keys are prefixed with nodes.hostname by default
 
+```
 memcached.app-1.reclaimed 0 1331661257
 memcached.app-1.expired_unfetched 0 1331661257
 memcached.app-1.hash_is_expanding 0 1331661257
@@ -76,3 +79,4 @@ memcached.app-1.rusage_user 1 1331661257
 memcached.app-1.delete_hits 0 1331661257
 memcached.app-1.decr_misses 0 1331661257
 memcached.app-1.get_hits 0 1331661257
+```
