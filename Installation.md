@@ -15,3 +15,14 @@ Installation
 ** Unit Test Dependencies **
 
 -   Mock - http://www.voidspace.org.uk/python/mock/
+
+
+Debian Squeeze
+====
+
+- apt-get install make pbuilder python-mock python-configobj
+- make builddeb
+- dpkg -i build/diamond_2.0.0_all.deb
+- cp /etc/diamond/diamond.conf.example /etc/diamond/diamond.conf
+- edit /etc/diamond/diamond.conf
+- /etc/init.d/diamond start
