@@ -11,6 +11,11 @@ ExampleCollector
 
 #### Example Output
 
+All keys are prefixed with nodes.hostname by default
+
+```
+```
+
 #### Customizing a collector
 
 Diamond collectors run within the diamond process and collect metrics that can be published to a graphite server.

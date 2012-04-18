@@ -12,3 +12,14 @@ DiskSpaceCollector
  * filesystems      - filesystems to examine
 
 #### Example Output
+
+All keys are prefixed with nodes.hostname by default
+
+```
+root.inodes_free
+root.gigabyte_free
+root.gigabyte_avail
+root.inodes_avail
+root.inodes_used
+root.gigabyte_used
+```

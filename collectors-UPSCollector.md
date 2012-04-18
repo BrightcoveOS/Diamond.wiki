@@ -13,3 +13,8 @@ This class collects data from NUT, a UPS interface for linux.
  * ups_name
 
 #### Example Output
+
+All keys are prefixed with nodes.hostname by default
+
+```
+```

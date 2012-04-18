@@ -14,6 +14,11 @@ NginxCollector
 
 #### Example Output
 
+All keys are prefixed with nodes.hostname by default
+
+```
+```
+
 #### Usage
 
 To enable the nginx status page to work with defaults,

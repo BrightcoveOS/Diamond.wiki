@@ -15,3 +15,8 @@ support within the PySensors Ctypes binding: http://pypi.python.org/pypi/PySenso
  * fahrenheit - True/False
 
 #### Example Output
+
+All keys are prefixed with nodes.hostname by default
+
+```
+```

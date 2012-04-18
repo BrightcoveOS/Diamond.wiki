@@ -12,3 +12,8 @@ PingCollector
  * target_n
 
 #### Example Output
+
+All keys are prefixed with nodes.hostname by default
+
+```
+```

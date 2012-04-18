@@ -13,6 +13,11 @@ The SNMPInterfaceCollector is designed for collecting interface data from remote
 
 #### Example Output
 
+All keys are prefixed with nodes.hostname by default
+
+```
+```
+
 #### Installation
 
 The snmpinterfacecollector.py module should be installed into your Diamond installation collectors directory. This directory is defined
