@@ -32,6 +32,7 @@ it features an API for implementing custom collectors for gathering metrics from
 - [HAProxyCollector](wiki/collectors-HAProxyCollector)
 - [HttpdCollector](wiki/collectors-HttpdCollector)
 - [InterruptCollector](wiki/collectors-InterruptCollector)
+- [KSMCollector](wiki/collectors-KSMCollector)
 - [LoadAverageCollector](wiki/collectors-LoadAverageCollector)
 - [MemcachedCollector](wiki/collectors-MemcachedCollector)
 - [MemoryCollector](wiki/collectors-MemoryCollector)
