@@ -7,7 +7,8 @@ DiskUsageCollector
 
 #### Options
 
- *  [Generic Options](Configuration)
+ * [Generic Options](Configuration)
+ * devices: A regex of which devices to gather metrics for. Defaults to md, sd, and xvd devices
 
 #### Example Output
 
