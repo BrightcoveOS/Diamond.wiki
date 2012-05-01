@@ -16,7 +16,50 @@ You can override the "systems" portion of the metric path by changing the "path_
 Collectors that require extra configuration settings will have a configuration file with defaults located in the collectors_path/collector/collector.conf file.
 To change the settings, please copy this file to collectors_config_path and change. This way, if future changes to the module change or add settings, your overrides will be preserved.
 
-Settings
+Logging
+=====
+
+Diamond defaults to logging at /var/log/diamond/diamond.log
+
+Sample of configuration to have log sent to both /var/log/diamond/diamond.log AND local syslog daemon:
+
+```
+[handlers]
+keys = rotated_file,syslog
+
+[loggers]
+keys = root
+
+[formatters]
+keys = syslog,default
+
+[logger_root]
+level = INFO
+handlers = syslog,rotated_file
+
+[handler_syslog]
+class = handlers.SysLogHandler
+level = DEBUG
+formatter = syslog
+args = ('/dev/log',)
+
+[formatter_syslog]
+format = %(asctime)-15s diamond[%(process)d] %(message)s
+datefmt = %b %d %H:%M:%S
+
+[handler_rotated_file]
+class = handlers.TimedRotatingFileHandler
+level = DEBUG
+formatter = default
+# rotate at midnight, each day and keep 7 days
+args = ('/var/log/diamond/diamond.log', 'midnight', 1, 7)
+
+[formatter_default]
+format = [%(asctime)s] [%(threadName)s] %(message)s
+datefmt =
+```
+
+Collector Settings
 =====
 
 Every collector has some default options
