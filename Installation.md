@@ -15,7 +15,7 @@ Installation
 
 ### Unit Test Dependencies 
 
-- [Mock](http://www.voidspace.org.uk/python/mock/)
+- [Mock 0.8](http://www.voidspace.org.uk/python/mock/)
 
 
 Debian Squeeze
