@@ -5,5 +5,5 @@ Send metrics to a [graphite](http://graphite.wikidot.com/) using the high perfor
 
 - enable it in `diamond.conf` :
 
-    handlers = diamond.handler.graphitepickle.GraphitePickleHandler
-
+`    handlers = diamond.handler.graphitepickle.GraphitePickleHandler
+`
