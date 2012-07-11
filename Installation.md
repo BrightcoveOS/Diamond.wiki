@@ -18,12 +18,12 @@ Installation
 - [Mock 0.8](http://www.voidspace.org.uk/python/mock/)
 
 
-Debian Squeeze
+Debian Squeeze / Ubuntu Precise
 ====
 
-- apt-get install make pbuilder python-mock python-configobj
+- sudo apt-get install make pbuilder python-mock python-configobj cdbs
 - make builddeb
-- dpkg -i build/diamond_0.2.0_all.deb
-- cp /etc/diamond/diamond.conf.example /etc/diamond/diamond.conf
+- sudo dpkg -i build/diamond_0.2.0_all.deb
+- sudo cp /etc/diamond/diamond.conf.example /etc/diamond/diamond.conf
 - edit /etc/diamond/diamond.conf
-- /etc/init.d/diamond start
+- sudo /etc/init.d/diamond start
