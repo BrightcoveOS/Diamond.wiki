@@ -1,17 +1,22 @@
 HAProxyCollector
 =====
 
+Collect HAProxy Stats
+
 #### Dependencies
 
- * urllib2
  * urlparse
+ * urllib2
 
 #### Options
 
  * [Generic Options](Configuration)
- * url          - Url to haproxy's stats in cvs format
- * user         - Username to auth
- * pass         - Password
+ * ignore_servers: Ignore servers, just collect frontend and backend stats
+ * user: Username
+ * byte_unit: Default numeric output(s)
+ * pass: Password
+ * url: Url to stats in csv format
+ * enabled: Enable collecting these metrics
 
 #### Example Output
 
@@ -19,3 +24,4 @@ All keys are prefixed with nodes.hostname by default
 
 ```
 ```
+

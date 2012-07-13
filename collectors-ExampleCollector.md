@@ -1,20 +1,11 @@
 ExampleCollector
 =====
 
+An example collector that verifies the answer to life, the universe, and everything does not change.
+
 #### Dependencies
 
- * None
-
-#### Options
-
- *  [Generic Options](Configuration)
-
-#### Example Output
-
-All keys are prefixed with nodes.hostname by default
-
-```
-```
+ * A sane universe
 
 #### Customizing a collector
 
@@ -27,9 +18,6 @@ Collectors are subclasses of diamond.collector.Collector. In their simplest form
     class ExampleCollector(diamond.collector.Collector):
 
         def collect(self):
-        """
-        Overrides the Collector.collect method
-        """
             # Set Metric Name
             metric_name = "my.example.metric"
 
@@ -51,3 +39,17 @@ Diamond looks for collectors in /usr/lib/diamond/collectors/ (on Ubuntu). By def
 Diamond collectors that require a separate configuration file should place a .cfg file in /etc/diamond/collectors/.
 The configuration file name should match the name of the diamond collector class.  For example, a collector called
 *examplecollector.ExampleCollector* could have its configuration file placed in /etc/diamond/collectors/ExampleCollector.cfg.
+
+#### Options
+
+ * [Generic Options](Configuration)
+ * enabled: Enable collecting these metrics
+ * byte_unit: Default numeric output(s)
+
+#### Example Output
+
+All keys are prefixed with nodes.hostname by default
+
+```
+```
+

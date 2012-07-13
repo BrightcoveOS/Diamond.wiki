@@ -1,25 +1,22 @@
 SockstatCollector
 =====
 
+Uses /proc/net/sockstat to collect data on number of open sockets
+
 #### Dependencies
 
  * /proc/net/sockstat
 
 #### Options
 
- *  [Generic Options](Configuration)
+ * [Generic Options](Configuration)
+ * enabled: Enable collecting these metrics
+ * byte_unit: Default numeric output(s)
 
 #### Example Output
 
 All keys are prefixed with nodes.hostname by default
 
 ```
-udp_mem
-used
-tcp_mem
-tcp_tw
-tcp_alloc
-udp_inuse
-tcp_orphan
-tcp_inuse
 ```
+

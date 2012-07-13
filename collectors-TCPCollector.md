@@ -1,22 +1,23 @@
 TCPCollector
 =====
 
+The TCPCollector class collects metrics on TCP stats
+
 #### Dependencies
 
  * /proc/net/netstat
 
 #### Options
 
- *  [Generic Options](Configuration)
- * allowed_names - list of entries to collect
+ * [Generic Options](Configuration)
+ * allowed_names: list of entries to collect
+ * enabled: Enable collecting these metrics
+ * byte_unit: Default numeric output(s)
 
 #### Example Output
 
 All keys are prefixed with nodes.hostname by default
 
 ```
-ListenDrops
-TCPTimeouts
-ListenOverflows
-TCPLoss
 ```
+

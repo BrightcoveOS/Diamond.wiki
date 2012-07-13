@@ -1,22 +1,7 @@
 SNMPInterfaceCollector
 =====
 
-The SNMPInterfaceCollector is designed for collecting interface data from remote SNMP-enabled devices such as routers and switches.
-
-#### Dependencies
-
--   pysnmp
-
-#### Options
-
- *  [Generic Options](Configuration)
-
-#### Example Output
-
-All keys are prefixed with nodes.hostname by default
-
-```
-```
+The SNMPInterfaceCollector is designed for collecting interface data from remote SNMP-enabled devices such as routers and switches using SNMP IF_MIB
 
 #### Installation
 
@@ -37,17 +22,37 @@ devices being polled. You may wish to change this to every 300 seconds. However 
     # Options for SNMPInterfaceCollector
     path = interface
     interval = 60
-
+   
     [devices]
-
+   
     [[router1]]
     host = router1.example.com
     port = 161
     community = public
-
+   
     [[router2]]
     host = router1.example.com
     port = 161
     community = public
 
 Note: If you modify the SNMPInterfaceCollector configuration, you will need to restart diamond.
+
+#### Dependencies
+
+ * pysmnp
+
+#### Options
+
+ * [Generic Options](Configuration)
+ * retries: Number of times to retry before bailing
+ * enabled: Enable collecting these metrics
+ * timeout: Number of seconds before timing out the snmp connection
+ * byte_unit: Default numeric output(s)
+
+#### Example Output
+
+All keys are prefixed with nodes.hostname by default
+
+```
+```
+

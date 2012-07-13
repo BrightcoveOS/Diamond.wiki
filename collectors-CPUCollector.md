@@ -1,21 +1,22 @@
 CPUCollector
 =====
 
+The CPUCollector collects CPU utilization metric using /proc/stat.
+
 #### Dependencies
 
  * /proc/stat
 
 #### Options
 
- *  [Generic Options](Configuration)
+ * [Generic Options](Configuration)
+ * enabled: Enable collecting these metrics
+ * byte_unit: Default numeric output(s)
 
 #### Example Output
 
 All keys are prefixed with nodes.hostname by default
 
 ```
-total.user
-total.system
-total.nice
-total.iowait
 ```
+

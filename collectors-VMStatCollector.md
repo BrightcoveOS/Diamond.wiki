@@ -1,21 +1,22 @@
 VMStatCollector
 =====
 
+Uses /proc/vmstat to collect data on virtual memory manager
+
 #### Dependencies
 
  * /proc/vmstat
 
 #### Options
 
- *  [Generic Options](Configuration)
+ * [Generic Options](Configuration)
+ * enabled: Enable collecting these metrics
+ * byte_unit: Default numeric output(s)
 
 #### Example Output
 
 All keys are prefixed with nodes.hostname by default
 
 ```
-pswpin
-pswpout
-pgpgin
-pgpgout
 ```
+

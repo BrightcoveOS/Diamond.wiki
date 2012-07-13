@@ -1,23 +1,11 @@
 NginxCollector
 =====
 
+Collect statistics from Nginx
+
 #### Dependencies
 
  * urllib2
-
-#### Options
-
- * [Generic Options](Configuration)
- * req_host
- * req_port
- * req_path
-
-#### Example Output
-
-All keys are prefixed with nodes.hostname by default
-
-```
-```
 
 #### Usage
 
@@ -36,3 +24,20 @@ following content:
       }
   }
 </pre>
+
+#### Options
+
+ * [Generic Options](Configuration)
+ * req_port: Port
+ * enabled: Enable collecting these metrics
+ * req_path: Path
+ * byte_unit: Default numeric output(s)
+ * req_host: Hostname
+
+#### Example Output
+
+All keys are prefixed with nodes.hostname by default
+
+```
+```
+
