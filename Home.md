@@ -9,16 +9,7 @@ it features an API for implementing custom collectors for gathering metrics from
 ## [Configuration](wiki/Configuration)
 
 ## [Collectors](wiki/Collectors)
+## [Handlers](wiki/Handlers)
 
 ## [Coding Standards](wiki/CodingStandards)
 ## [Contributors](https://github.com/BrightcoveOS/Diamond/graphs/contributors)
-
-====
-
-## Handlers
-- [ArchiveHandler](wiki/handler-ArchiveHandler)
-- [GmetricHandler](wiki/handler-GmetricHandler)
-- [GraphiteHandler](wiki/handler-GraphiteHandler)
-- [GraphitePickleHandler](wiki/handler-GraphitePickleHandler)
-- [NullHandler](wiki/handler-NullHandler)
-- [MysqlHandler](wiki/handler-MysqlHandler)
