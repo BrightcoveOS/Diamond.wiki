@@ -73,7 +73,9 @@ Every collector has some default options
  * byte_unit        - List of units to convert bit/byte numeric types to. Defaults to bytes
  * hostname         - Hardcode an hostname rather then finding one
  * hostname_method  - Change the method to find the hostname. Valid options are
+   * fqdn        = Hostname with . replaced by _ (www_example_com)
    * fqdn_short  = Default. Similar to hostname -s
-   * fqdn_rev    = hostname in reverse (com.example.www)
+   * fqdn_rev    = Hostname in reverse (com.example.www)
    * uname_short = Similar to uname -n, but only the first part
    * uname_rev   = uname -r in reverse (com.example.www)
+   * none        = no hostname autodetection. just use the statically defined hostname
