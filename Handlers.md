@@ -1,8 +1,8 @@
 ## Handlers
 
- - [ArchiveHandler](wiki/handler-ArchiveHandler)
- - [GmetricHandler](wiki/handler-GmetricHandler)
- - [GraphiteHandler](wiki/handler-GraphiteHandler)
- - [GraphitePickleHandler](wiki/handler-GraphitePickleHandler)
- - [NullHandler](wiki/handler-NullHandler)
- - [StatsdHandler](wiki/handler-StatsdHandler)
+ - [ArchiveHandler](handler-ArchiveHandler)
+ - [GmetricHandler](handler-GmetricHandler)
+ - [GraphiteHandler](handler-GraphiteHandler)
+ - [GraphitePickleHandler](handler-GraphitePickleHandler)
+ - [NullHandler](handler-NullHandler)
+ - [StatsdHandler](handler-StatsdHandler)
