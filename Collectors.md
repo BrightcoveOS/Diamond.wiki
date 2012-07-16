@@ -13,6 +13,7 @@
  - [HAProxyCollector](collectors-HAProxyCollector)
  - [HadoopCollector](collectors-HadoopCollector)
  - [HttpdCollector](collectors-HttpdCollector)
+ - [IPMISensorCollector](collectors-IPMISensorCollector)
  - [InterruptCollector](collectors-InterruptCollector)
  - [KSMCollector](collectors-KSMCollector)
  - [KVMCollector](collectors-KVMCollector)
