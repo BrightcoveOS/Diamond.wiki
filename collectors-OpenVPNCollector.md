@@ -35,7 +35,9 @@ You can also specify multiple and mixed instances::
 #### Options
 
  * [Generic Options](Configuration)
+ * instances: List of instances to collect stats from
  * enabled: Enable collecting these metrics
+ * timeout: network timeout
  * byte_unit: Default numeric output(s)
 
 #### Example Output
