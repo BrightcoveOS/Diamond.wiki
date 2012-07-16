@@ -13,8 +13,11 @@ By default diamond publishes metrics using the following form:
 
 You can override the "systems" portion of the metric path by changing the "path_prefix" setting in the configuration file.
 
-Collectors that require extra configuration settings will have a configuration file with defaults located in the collectors_path/collector/collector.conf file.
-To change the settings, please copy this file to collectors_config_path and change. This way, if future changes to the module change or add settings, your overrides will be preserved.
+Configuration is handled via diamond.cfg and collector specific files in /etc/diamond/collectors/ by default. Each collector's defaults are overridden by /etc/diamond.cfg and then by the specific collector config file, so if you want to make a change to all the collectors, please edit the default collector section in diamond.cfg. If you want to change a spcific collector, please edit the specific collector config in /etc/diamond/collectors/.
+
+We also have diamond-setup. It will walk you though setting up diamond and it's collectors. It will display information about the collector, ask you to enable or disable it, and any collector specfiic settings it might have. This should be a easy way for one to setup and run diamond.
+
+If you have any questions at all, please feel free to stop by and talk to us on irc, [#python-diamond](irc://chat.freenode.net:6667/%23python-diamond) on [freenode](http://www.freenode.net). [Webchat](http://webchat.freenode.net/?channels=python-diamond)
 
 Logging
 =====
