@@ -1,5 +1,6 @@
 ## Collectors
 
+ - [ApcupsdCollector](collectors-ApcupsdCollector)
  - [BindCollector](collectors-BindCollector)
  - [CPUCollector](collectors-CPUCollector)
  - [ConnTrackCollector](collectors-ConnTrackCollector)
