@@ -6,3 +6,4 @@
  - [GraphitePickleHandler](handler-GraphitePickleHandler)
  - [NullHandler](handler-NullHandler)
  - [StatsdHandler](handler-StatsdHandler)
+ - [zmqHandler](handler-zmqHandler)
