@@ -21,6 +21,9 @@ We extract out the key after target_ and use it in the graphite node we push.
 #### Options
 
  * [Generic Options](Configuration)
+ * bin: The path to the ping binary
+ * sudo_cmd: Path to sudo
+ * use_sudo: Use sudo?
  * enabled: Enable collecting these metrics
  * byte_unit: Default numeric output(s)
 

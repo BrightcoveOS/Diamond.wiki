@@ -11,9 +11,11 @@ This class collects data from NUT, a UPS interface for linux.
 
  * [Generic Options](Configuration)
  * bin: The path to the upsc binary
- * ups_name: The name of the ups to collect data for
- * enabled: Enable collecting these metrics
  * byte_unit: Default numeric output(s)
+ * ups_name: The name of the ups to collect data for
+ * sudo_cmd: Path to sudo
+ * use_sudo: Use sudo?
+ * enabled: Enable collecting these metrics
 
 #### Example Output
 

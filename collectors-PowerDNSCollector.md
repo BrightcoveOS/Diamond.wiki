@@ -11,7 +11,9 @@ pdns_control binary.
 #### Options
 
  * [Generic Options](Configuration)
- * pdns_control: Path to pdns_control binary
+ * bin: The path to the pdns_control binary
+ * sudo_cmd: Path to sudo
+ * use_sudo: Use sudo?
  * enabled: Enable collecting these metrics
  * byte_unit: Default numeric output(s)
 

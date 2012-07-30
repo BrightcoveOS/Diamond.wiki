@@ -10,9 +10,12 @@ Collect data from S.M.A.R.T.'s attribute reporting.
 #### Options
 
  * [Generic Options](Configuration)
+ * bin: The path to the smartctl binary
+ * byte_unit: Default numeric output(s)
+ * sudo_cmd: Path to sudo
+ * use_sudo: Use sudo?
  * enabled: Enable collecting these metrics
  * devices: device regex to collect stats on
- * byte_unit: Default numeric output(s)
 
 #### Example Output
 
