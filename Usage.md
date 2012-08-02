@@ -18,10 +18,10 @@ For testing, diamond can also be started directly in debug mode without installi
 Make can also build packages for CentOS/RHEL, Ubuntu/Debian, or generate a tar ball.
 
     make buildrpm
-    sudo yum localinstall --nogpgcheck dist/diamond-3.0.0-1.noarch.rpm
+    sudo yum localinstall --nogpgcheck dist/diamond-3.0.2-1.noarch.rpm
 
     make builddeb
-    sudo dpkg -i dist/diamond-3.0.0-1.deb
+    sudo dpkg -i dist/diamond-3.0.2-1.deb
 
     make tar
-    tar -xzvf dist/diamond-3.0.0.tar.gz
+    tar -xzvf dist/diamond-3.0.2.tar.gz
