@@ -15,8 +15,7 @@ The CPUCollector collects CPU utilization metric using /proc/stat.
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

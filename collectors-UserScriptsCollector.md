@@ -26,8 +26,7 @@ They are not passed any arguments and if they return an error code, no metrics a
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

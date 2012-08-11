@@ -19,8 +19,7 @@ pdns_control binary.
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

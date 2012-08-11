@@ -42,8 +42,7 @@ You can also specify multiple and mixed instances::
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

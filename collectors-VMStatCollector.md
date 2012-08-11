@@ -15,8 +15,7 @@ Uses /proc/vmstat to collect data on virtual memory manager
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

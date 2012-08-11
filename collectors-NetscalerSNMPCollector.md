@@ -19,8 +19,7 @@ balancing, firewall, proxy and VPN functions.
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

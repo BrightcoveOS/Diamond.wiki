@@ -29,8 +29,7 @@ We extract out the key after target_ and use it in the graphite node we push.
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

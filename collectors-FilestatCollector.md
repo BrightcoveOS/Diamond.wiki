@@ -15,8 +15,7 @@ Uses /proc/sys/fs/file-nr to collect data on number of open files
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

@@ -15,8 +15,7 @@ Uses /proc/loadavg to collect data on load average
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

@@ -26,8 +26,7 @@ Collects stats from bind 9.5's statistics server
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

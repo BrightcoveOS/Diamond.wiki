@@ -19,8 +19,7 @@ Shells out to get nagios statistics, which may or may not require sudo access
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

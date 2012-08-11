@@ -18,8 +18,7 @@ This class collects data on memory utilization
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

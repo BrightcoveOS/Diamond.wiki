@@ -21,8 +21,7 @@ It can be enabled, if compiled into your kernel, by echoing 1 to
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

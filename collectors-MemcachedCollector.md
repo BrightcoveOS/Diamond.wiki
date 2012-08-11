@@ -34,8 +34,7 @@ Repeat the app-1 block as many times as needed for different host/port combos
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

@@ -23,8 +23,7 @@ Uses /proc/mounts and os.statvfs() to get disk space usage
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

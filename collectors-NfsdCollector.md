@@ -15,8 +15,7 @@ The NfsdCollector collects nfsd utilization metrics using /proc/net/rpc/nfsd.
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

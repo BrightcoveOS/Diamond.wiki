@@ -18,8 +18,7 @@ Diamond collector for Hadoop metrics, see:
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

@@ -18,8 +18,7 @@ Shells out to get the value of sysctl net.netfilter.nf_conntrack_count
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

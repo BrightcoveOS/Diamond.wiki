@@ -19,8 +19,7 @@ This class collects data from NUT, a UPS interface for linux.
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

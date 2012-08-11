@@ -19,8 +19,7 @@ Collect data from S.M.A.R.T.'s attribute reporting.
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

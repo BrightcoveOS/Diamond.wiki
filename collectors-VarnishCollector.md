@@ -18,8 +18,7 @@ VarnishCollector grabs stats from Varnish and submits them the Graphite
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

@@ -51,8 +51,7 @@ Note: If you modify the SNMPInterfaceCollector configuration, you will need to r
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 

@@ -17,8 +17,7 @@ SNMPCollector is a special collector for collecting data from using SNMP
 
 #### Example Output
 
-All keys are prefixed with nodes.hostname by default
-
 ```
+__EXAMPLESHERE__
 ```
 
