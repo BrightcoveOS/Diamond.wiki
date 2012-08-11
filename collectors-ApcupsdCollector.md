@@ -23,12 +23,12 @@ apcuspd in NIS mode.
 #### Example Output
 
 ```
-servers.hostname.localhost.TIMELEFT 73.9
-servers.hostname.localhost.LINEV 124.0
-servers.hostname.localhost.NUMXFERS 0.0
-servers.hostname.localhost.TONBATT 0.0
 servers.hostname.localhost.BATTV 27.3
 servers.hostname.localhost.BCHARGE 100.0
+servers.hostname.localhost.LINEV 124.0
 servers.hostname.localhost.LOADPCT 5.0
+servers.hostname.localhost.NUMXFERS 0.0
+servers.hostname.localhost.TIMELEFT 73.9
+servers.hostname.localhost.TONBATT 0.0
 ```
 

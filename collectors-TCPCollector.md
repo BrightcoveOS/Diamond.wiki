@@ -17,6 +17,9 @@ The TCPCollector class collects metrics on TCP stats
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.ListenDrops 0
+servers.hostname.ListenOverflows 0
+servers.hostname.TCPLoss 188
+servers.hostname.TCPTimeouts 15265
 ```
 

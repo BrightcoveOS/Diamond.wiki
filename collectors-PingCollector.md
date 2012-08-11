@@ -30,6 +30,6 @@ We extract out the key after target_ and use it in the graphite node we push.
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.localhost 11
 ```
 

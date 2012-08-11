@@ -18,6 +18,7 @@ values are ignored.
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.db_keys.db_nested_key 1
+servers.hostname.dbkey 2
 ```
 

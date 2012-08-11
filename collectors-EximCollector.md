@@ -19,6 +19,6 @@ Shells out to get the exim queue length
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.queuesize 33.0
 ```
 

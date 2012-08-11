@@ -19,6 +19,6 @@ Shells out to get the value of sysctl net.netfilter.nf_conntrack_count
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.nf_conntrack_count 33.0
 ```
 

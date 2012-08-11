@@ -19,6 +19,10 @@ Collect stats from Apache HTTPD server using mod_status
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.BusyWorkers 9
+servers.hostname.BytesPerReq 5418
+servers.hostname.BytesPerSec 165
+servers.hostname.IdleWorkers 0
+servers.hostname.ReqPerSec 0
 ```
 

@@ -49,6 +49,6 @@ The configuration file name should match the name of the diamond collector class
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.my.example.metric 42
 ```
 

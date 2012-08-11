@@ -27,6 +27,7 @@ They are not passed any arguments and if they return an error code, no metrics a
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.example.1 42
+servers.hostname.example.2 24
 ```
 

@@ -19,6 +19,9 @@ Shells out to get ipvs statistics, which may or may not require sudo access
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.172_16_1_56:443.10_68_15_66:443.conns 59
+servers.hostname.172_16_1_56:443.10_68_15_66:443.outbytes 216873
+servers.hostname.172_16_1_56:443.total.conns 59
+servers.hostname.172_16_1_56:80.total.conns 116
 ```
 

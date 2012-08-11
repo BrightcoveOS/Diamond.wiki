@@ -19,6 +19,10 @@ Collect metrics from Puppet Dashboard
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.changed 10
+servers.hostname.pending 0
+servers.hostname.unchanged 4
+servers.hostname.unreported 0
+servers.hostname.unresponsive 3
 ```
 

@@ -16,6 +16,10 @@ Uses /proc/loadavg to collect data on load average
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.01 (0.0, 2)
+servers.hostname.05 (0.32, 2)
+servers.hostname.15 (0.56, 2)
+servers.hostname.processes_running 1
+servers.hostname.processes_total 235
 ```
 

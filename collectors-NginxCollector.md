@@ -37,6 +37,12 @@ following content:
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.act_reads 2
+servers.hostname.act_waits 0
+servers.hostname.act_writes 1
+servers.hostname.active_connections 3
+servers.hostname.conn_accepted 396396
+servers.hostname.conn_handled 396396
+servers.hostname.req_handled 396396
 ```
 

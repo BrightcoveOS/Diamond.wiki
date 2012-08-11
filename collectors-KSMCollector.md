@@ -22,6 +22,13 @@ It can be enabled, if compiled into your kernel, by echoing 1 to
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.full_scans 123.0
+servers.hostname.pages_shared 124.0
+servers.hostname.pages_sharing 125.0
+servers.hostname.pages_to_scan 100.0
+servers.hostname.pages_unshared 126.0
+servers.hostname.pages_volatile 127.0
+servers.hostname.run 1.0
+servers.hostname.sleep_millisecs 20.0
 ```
 

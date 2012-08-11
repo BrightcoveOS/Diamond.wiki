@@ -21,6 +21,39 @@ with server hardware but usually not available in consumer hardware.
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.+12V 12.031
+servers.hostname.+1_1V 1.112
+servers.hostname.+1_5V 1.512
+servers.hostname.+1_8V 1.824
+servers.hostname.+3_3V 3.288
+servers.hostname.+3_3VSB 3.24
+servers.hostname.+5V 4.992
+servers.hostname.CPU1.DIMM 1.512
+servers.hostname.CPU1.VTT 1.12
+servers.hostname.CPU1.Vcore 1.08
+servers.hostname.CPU2.DIMM 1.512
+servers.hostname.CPU2.VTT 1.176
+servers.hostname.CPU2.Vcore 1.0
+servers.hostname.Fan1 4185.0
+servers.hostname.Fan2 4185.0
+servers.hostname.Fan3 4185.0
+servers.hostname.Fan7 3915.0
+servers.hostname.Fan8 3915.0
+servers.hostname.Intrusion 0.0
+servers.hostname.P1-DIMM1A.Temp 41.0
+servers.hostname.P1-DIMM1B.Temp 39.0
+servers.hostname.P1-DIMM2A.Temp 38.0
+servers.hostname.P1-DIMM2B.Temp 40.0
+servers.hostname.P1-DIMM3A.Temp 37.0
+servers.hostname.P1-DIMM3B.Temp 38.0
+servers.hostname.P2-DIMM1A.Temp 39.0
+servers.hostname.P2-DIMM1B.Temp 38.0
+servers.hostname.P2-DIMM2A.Temp 39.0
+servers.hostname.P2-DIMM2B.Temp 39.0
+servers.hostname.P2-DIMM3A.Temp 39.0
+servers.hostname.P2-DIMM3B.Temp 40.0
+servers.hostname.PS.Status 0.0
+servers.hostname.System.Temp 32.0
+servers.hostname.VBAT 3.24
 ```
 

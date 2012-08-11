@@ -16,6 +16,9 @@ Uses /proc/vmstat to collect data on virtual memory manager
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.pgpgin 0.0
+servers.hostname.pgpgout 9.2
+servers.hostname.pswpin 0.0
+servers.hostname.pswpout 0.0
 ```
 
