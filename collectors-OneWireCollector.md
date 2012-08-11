@@ -28,6 +28,7 @@ Author: Tomasz Prus
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.28_2F702A010000.p11 999
+servers.hostname.28_A76569020000.t 22.4375
 ```
 
