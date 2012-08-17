@@ -11,7 +11,8 @@ metric.path.b 2
 metric.path.c 3
 ```
 
-They are not passed any arguments and if they return an error code, no metrics are collected.
+They are not passed any arguments and if they return an error code,
+no metrics are collected.
 
 #### Dependencies
 

@@ -4,11 +4,11 @@ DiskUsageCollector
 Collect IO Stats
 
  * http://www.kernel.org/doc/Documentation/iostats.txt
- 
+
 #### Dependencies
 
  * /proc/diskstats
- 
+
 #### Options
 
  * [Generic Options](Configuration)

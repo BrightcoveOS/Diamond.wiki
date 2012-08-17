@@ -5,7 +5,8 @@ Collects stats from bind 9.5's statistics server
 
 #### Dependencies
 
- * [bind 9.5](http://www.isc.org/software/bind/new-features/9.5) configured with libxml2 and statistics-channels
+ * [bind 9.5](http://www.isc.org/software/bind/new-features/9.5)
+    configured with libxml2 and statistics-channels
 
 #### Options
 
@@ -19,7 +20,7 @@ Collects stats from bind 9.5's statistics server
  * publish: Available stats: 
  - resolver (Per-view resolver and cache statistics) 
  - server (Incoming requests and their answers) 
- - zonemgmt (Requests/responses related to zone management) 
+ - zonemgmt (Zone management requests/responses)
  - sockets (Socket statistics) 
  - memory (Global memory usage) 
 

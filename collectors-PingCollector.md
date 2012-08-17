@@ -7,7 +7,7 @@ Only valid for ipv4 hosts currently
 #### Dependencies
 
  * ping
- 
+
 #### Configuration
 
 Configuration is done by adding in extra keys like this

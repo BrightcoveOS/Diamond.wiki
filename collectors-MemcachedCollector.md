@@ -14,9 +14,9 @@ diamond.conf
 ```
     [[MemcachedCollector]]
     enabled = True
-    
+
     [[[hosts]]]
-    
+
     [[[[app-1]]]
     host = localhost
     port = 11211

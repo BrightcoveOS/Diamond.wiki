@@ -1,4 +1,4 @@
 zmqHandler
 ====
 
-Output the collected values to . Zer0MQ pub/sub channel
+Output the collected values to a Zer0MQ pub/sub channel

@@ -1,7 +1,8 @@
 IPMISensorCollector
 =====
 
-This collector uses the [ipmitool](http://openipmi.sourceforge.net/) to read hardware sensors from servers
+This collector uses the [ipmitool](http://openipmi.sourceforge.net/) to read
+hardware sensors from servers
 using the Intelligent Platform Management Interface (IPMI). IPMI is very common
 with server hardware but usually not available in consumer hardware.
 

@@ -9,9 +9,14 @@ Uses /proc/mounts and os.statvfs() to get disk space usage
 
 #### Examples
 
-    exclude_filters = ,                 # no exclude filters at all
-    exclude_filters = ^/boot, ^/mnt     # exclude everything that begins /boot or /mnt
-    exclude_filters = m,                # exclude everything that includes the letter 'm'
+    # no exclude filters at all
+    exclude_filters =,
+
+    # exclude everything that begins /boot or /mnt
+    exclude_filters = ^/boot, ^/mnt
+
+    # exclude everything that includes the letter 'm'
+    exclude_filters = m,
 
 #### Options
 

@@ -10,7 +10,8 @@ It can be enabled, if compiled into your kernel, by echoing 1 to
 
 #### Dependencies
 
- * KSM built into your kernel. It does not have to be enabled, but the stats will be less than useful if it isn't :-)
+ * KSM built into your kernel. It does not have to be enabled, but the stats
+ will be less than useful if it isn't:-)
 
 #### Options
 
