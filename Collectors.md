@@ -44,6 +44,7 @@
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector)
+ - [StatsCollector](collectors-StatsCollector)
  - [TCPCollector](collectors-TCPCollector)
  - [UPSCollector](collectors-UPSCollector)
  - [UserScriptsCollector](collectors-UserScriptsCollector)

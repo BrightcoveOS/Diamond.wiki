@@ -1,0 +1,55 @@
+StatsCollector
+=====
+
+
+This is a slightly unusual 'collector'. It collects and uploads stats to a
+app engine instance run by Rob Smith. The stats collected are:
+
+ * Per collector enabled or not
+ * Per collector interval time
+ * Global collector reload interval
+ * Global handlers
+ * Any custom collector set stats
+ 
+These stats are stored anonymously (other then UUID), processed and the results
+are at [http://diamond-stats.appspot.com/](http://diamond-stats.appspot.com/).
+
+These values can help us know more about how Diamond is being used and can help
+us target development efforts in the future.
+
+#### Requirements
+
+You can install Smolt and run it once or run the following from a terminal
+
+Linux:
+
+ * mkdir /etc/smolt
+ * cd /etc/smolt
+ * cat /proc/sys/kernel/random/uuid > hw-uuid
+
+Others:
+
+ * mkdir /etc/smolt
+ * cd /etc/smolt
+ * curl -Lo- http://utils.kormoc.com/uuid/get.php > hw-uuid
+
+#### Dependencies
+
+ * /etc/smolt/hw-uuid
+ * urllib
+ * json/simplejson
+
+#### Options
+
+ * [Generic Options](Configuration)
+ * url: The url to post stats to.
+ * enabled: Enable collecting these metrics
+ * byte_unit: Default numeric output(s)
+ * uuidfile: The path to the uuid file
+
+#### Example Output
+
+```
+__EXAMPLESHERE__
+```
+
