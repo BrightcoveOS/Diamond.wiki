@@ -20,3 +20,8 @@ Currently Linux and SunOS platforms are supported.
 
 # How do I use Facet?
 
+`
+import facet
+f = facet.Facet()
+(1m, 5m, 15m, total_proc, running_proc) = f.loadavg.get_load_average()
+`
