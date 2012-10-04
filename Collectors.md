@@ -25,6 +25,7 @@
  - [MongoDBCollector](collectors-MongoDBCollector)
  - [MonitCollector](collectors-MonitCollector)
  - [MySQLCollector](collectors-MySQLCollector)
+ - [MySQLPerfCollector](collectors-MySQLPerfCollector)
  - [NagiosStatsCollector](collectors-NagiosStatsCollector)
  - [NetscalerSNMPCollector](collectors-NetscalerSNMPCollector)
  - [NetworkCollector](collectors-NetworkCollector)
