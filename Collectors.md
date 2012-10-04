@@ -42,6 +42,7 @@
  - [ResqueWebCollector](collectors-ResqueWebCollector)
  - [SNMPCollector](collectors-SNMPCollector)
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
+ - [ServerTechPDUCollector](collectors-ServerTechPDUCollector)
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector)
  - [StatsCollector](collectors-StatsCollector)
