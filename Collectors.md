@@ -1,11 +1,13 @@
 ## Collectors
 
+Note that the default collectors are noted via the super-script symbol <sup>♦</sup>.
+
  - [ApcupsdCollector](collectors-ApcupsdCollector)
  - [BindCollector](collectors-BindCollector)
- - [CPUCollector](collectors-CPUCollector)
+ - [CPUCollector](collectors-CPUCollector) <sup>♦</sup>
  - [ConnTrackCollector](collectors-ConnTrackCollector)
- - [DiskSpaceCollector](collectors-DiskSpaceCollector)
- - [DiskUsageCollector](collectors-DiskUsageCollector)
+ - [DiskSpaceCollector](collectors-DiskSpaceCollector) <sup>♦</sup>
+ - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
  - [ElasticSearchCollector](collectors-ElasticSearchCollector)
  - [ExampleCollector](collectors-ExampleCollector)
  - [EximCollector](collectors-EximCollector)
@@ -19,9 +21,9 @@
  - [KSMCollector](collectors-KSMCollector)
  - [KVMCollector](collectors-KVMCollector)
  - [LMSensorsCollector](collectors-LMSensorsCollector)
- - [LoadAverageCollector](collectors-LoadAverageCollector)
+ - [LoadAverageCollector](collectors-LoadAverageCollector) <sup>♦</sup>
  - [MemcachedCollector](collectors-MemcachedCollector)
- - [MemoryCollector](collectors-MemoryCollector)
+ - [MemoryCollector](collectors-MemoryCollector) <sup>♦</sup>
  - [MongoDBCollector](collectors-MongoDBCollector)
  - [MonitCollector](collectors-MonitCollector)
  - [MySQLCollector](collectors-MySQLCollector)
@@ -45,11 +47,11 @@
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
  - [ServerTechPDUCollector](collectors-ServerTechPDUCollector)
  - [SmartCollector](collectors-SmartCollector)
- - [SockstatCollector](collectors-SockstatCollector)
+ - [SockstatCollector](collectors-SockstatCollector) <sup>♦</sup>
  - [StatsCollector](collectors-StatsCollector)
  - [TCPCollector](collectors-TCPCollector)
  - [UPSCollector](collectors-UPSCollector)
  - [UserScriptsCollector](collectors-UserScriptsCollector)
- - [VMStatCollector](collectors-VMStatCollector)
+ - [VMStatCollector](collectors-VMStatCollector) <sup>♦</sup>
  - [VarnishCollector](collectors-VarnishCollector)
  - [XENCollector](collectors-XENCollector)
