@@ -24,5 +24,6 @@ servers.hostname.BytesPerReq 5418
 servers.hostname.BytesPerSec 165
 servers.hostname.IdleWorkers 0
 servers.hostname.ReqPerSec 0
+servers.hostname.TotalAccesses 8314
 ```
 
