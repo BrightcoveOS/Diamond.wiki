@@ -10,12 +10,14 @@ balancing, firewall, proxy and VPN functions.
 
  * [Generic Options](Configuration)
  * retries: Number of times to retry before bailing
- * host: netscaler dns address
  * byte_unit: Default numeric output(s)
- * timeout: Seconds before timing out the snmp connection
+ * exclude_service_type: list of service types to exclude (see MIB EntityProtocolType)
+ * exclude_vserver_type: list of vserver types to exclude (see MIB EntityProtocolType)
  * enabled: Enable collecting these metrics
- * port: Netscaler port to collect snmp data
  * community: SNMP community
+ * host: netscaler dns address
+ * timeout: Seconds before timing out the snmp connection
+ * port: Netscaler port to collect snmp data
 
 #### Example Output
 

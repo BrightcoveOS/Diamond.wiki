@@ -36,6 +36,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [OneWireCollector](collectors-OneWireCollector)
  - [OpenVPNCollector](collectors-OpenVPNCollector)
  - [PingCollector](collectors-PingCollector)
+ - [PostfixCollector](collectors-PostfixCollector)
  - [PostgresqlCollector](collectors-PostgresqlCollector)
  - [PostqueueCollector](collectors-PostqueueCollector)
  - [PowerDNSCollector](collectors-PowerDNSCollector)
