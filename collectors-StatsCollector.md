@@ -10,7 +10,7 @@ app engine instance run by Rob Smith. The stats collected are:
  * Global collector reload interval
  * Global handlers
  * Any custom collector set stats
- 
+
 These stats are stored anonymously (other then UUID), processed and the results
 are at [http://diamond-stats.appspot.com/](http://diamond-stats.appspot.com/).
 

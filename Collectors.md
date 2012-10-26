@@ -53,6 +53,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [TCPCollector](collectors-TCPCollector)
  - [UPSCollector](collectors-UPSCollector)
  - [UserScriptsCollector](collectors-UserScriptsCollector)
+ - [UsersCollector](collectors-UsersCollector)
  - [VMStatCollector](collectors-VMStatCollector) <sup>♦</sup>
  - [VarnishCollector](collectors-VarnishCollector)
  - [XENCollector](collectors-XENCollector)
