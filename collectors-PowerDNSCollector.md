@@ -20,28 +20,27 @@ pdns_control binary.
 #### Example Output
 
 ```
-servers.hostname.battery.charge.charge 100.0
-servers.hostname.battery.charge.low 10.0
-servers.hostname.battery.charge.warning 20.0
-servers.hostname.battery.runtime.low 300.0
-servers.hostname.battery.runtime.runtime 960.0
-servers.hostname.battery.voltage.nominal 12.0
-servers.hostname.battery.voltage.voltage 4.9
-servers.hostname.driver.parameter.pollfreq 30.0
-servers.hostname.driver.parameter.pollinterval 2.0
-servers.hostname.driver.version.internal 0.34
-servers.hostname.input.transfer.high 0.0
-servers.hostname.input.transfer.low 0.0
-servers.hostname.input.voltage.nominal 120.0
-servers.hostname.input.voltage.voltage 121.0
-servers.hostname.output.voltage.voltage 120.0
-servers.hostname.ups.delay.shutdown 20.0
-servers.hostname.ups.delay.start 30.0
-servers.hostname.ups.load.load 46.0
-servers.hostname.ups.productid.productid 501.0
-servers.hostname.ups.realpower.nominal 330.0
-servers.hostname.ups.timer.shutdown -60.0
-servers.hostname.ups.timer.start 0.0
-servers.hostname.ups.vendorid.vendorid 764.0
+servers.hostname.corrupt-packets 1.0
+servers.hostname.deferred-cache-inserts 2.0
+servers.hostname.deferred-cache-lookup 3.0
+servers.hostname.latency 4.0
+servers.hostname.packetcache-hit 5.0
+servers.hostname.packetcache-miss 6.0
+servers.hostname.packetcache-size 7.0
+servers.hostname.qsize-q 8.0
+servers.hostname.query-cache-hit 9.0
+servers.hostname.query-cache-miss 10.0
+servers.hostname.recursing-answers 11.0
+servers.hostname.recursing-questions 12.0
+servers.hostname.servfail-packets 13.0
+servers.hostname.tcp-answers 14.0
+servers.hostname.tcp-queries 15.0
+servers.hostname.timedout-packets 16.0
+servers.hostname.udp-answers 17.0
+servers.hostname.udp-queries 18.0
+servers.hostname.udp4-answers 19.0
+servers.hostname.udp4-queries 20.0
+servers.hostname.udp6-answers 21.0
+servers.hostname.udp6-queries 22.0
 ```
 
