@@ -49,6 +49,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [ServerTechPDUCollector](collectors-ServerTechPDUCollector)
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector) <sup>♦</sup>
+ - [SoftInterruptCollector](collectors-SoftInterruptCollector)
  - [StatsCollector](collectors-StatsCollector)
  - [TCPCollector](collectors-TCPCollector)
  - [UPSCollector](collectors-UPSCollector)
