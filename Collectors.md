@@ -48,6 +48,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SNMPCollector](collectors-SNMPCollector)
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
  - [ServerTechPDUCollector](collectors-ServerTechPDUCollector)
+ - [SlabInfoCollector](collectors-SlabInfoCollector)
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector) <sup>♦</sup>
  - [SoftInterruptCollector](collectors-SoftInterruptCollector)

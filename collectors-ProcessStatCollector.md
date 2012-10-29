@@ -17,10 +17,10 @@ The ProcessStatCollector collects metrics on process stats from
 #### Example Output
 
 ```
-servers.hostname.softirq.btime 1319181102
-servers.hostname.softirq.ctxt 1791
-servers.hostname.softirq.processes 2
-servers.hostname.softirq.procs_blocked 0
-servers.hostname.softirq.procs_running 1
+servers.hostname.proc.btime 1319181102
+servers.hostname.proc.ctxt 1791
+servers.hostname.proc.processes 2
+servers.hostname.proc.procs_blocked 0
+servers.hostname.proc.procs_running 1
 ```
 
