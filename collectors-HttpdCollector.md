@@ -9,12 +9,13 @@ Collect stats from Apache HTTPD server using mod_status
  * httplib
  * urlparse
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * url: Url to server-status in auto format
- * enabled: Enable collecting these metrics
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>url</td><td>http://localhost:8080/server-status?auto</td><td>Url to server-status in auto format</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

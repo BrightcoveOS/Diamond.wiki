@@ -39,13 +39,14 @@ Others:
  * urllib
  * json/simplejson
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * url: The url to post stats to.
- * enabled: Enable collecting these metrics
- * byte_unit: Default numeric output(s)
- * uuidfile: The path to the uuid file
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>url</td><td>http://diamond-stats.appspot.com/submitstats</td><td>The url to post stats to.</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+<tr><td>uuidfile</td><td>/etc/smolt/hw-uuid</td><td>The path to the uuid file</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

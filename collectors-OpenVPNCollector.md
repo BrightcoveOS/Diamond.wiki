@@ -32,13 +32,14 @@ You can also specify multiple and mixed instances::
 
  * urlparse
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * instances: List of instances to collect stats from
- * enabled: Enable collecting these metrics
- * timeout: network timeout
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>instances</td><td>file:///var/log/openvpn/status.log</td><td>List of instances to collect stats from</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>timeout</td><td>10</td><td>network timeout</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

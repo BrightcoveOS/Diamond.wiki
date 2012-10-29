@@ -7,11 +7,12 @@ Uses /proc/net/sockstat to collect data on number of open sockets
 
  * /proc/net/sockstat
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * enabled: Enable collecting these metrics
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>enabled</td><td>True</td><td>Enable collecting these metrics</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

@@ -25,14 +25,15 @@ following content:
   }
 </pre>
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * req_port: Port
- * enabled: Enable collecting these metrics
- * req_path: Path
- * byte_unit: Default numeric output(s)
- * req_host: Hostname
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>req_port</td><td>8080</td><td>Port</td><td>int</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>req_path</td><td>/nginx_status</td><td>Path</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+<tr><td>req_host</td><td>localhost</td><td>Hostname</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

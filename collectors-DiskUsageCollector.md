@@ -9,13 +9,14 @@ Collect IO Stats
 
  * /proc/diskstats
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * sector_size: The size to use to calculate sector usage
- * enabled: Enable collecting these metrics
- * devices: A regex of which devices to gather metrics for. Defaults to md, sd, xvd, disk, and dm devices
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>sector_size</td><td>512</td><td>The size to use to calculate sector usage</td><td>int</td></tr>
+<tr><td>enabled</td><td>True</td><td>Enable collecting these metrics</td><td>str</td></tr>
+<tr><td>devices</td><td>md[0-9]+$|sd[a-z]+[0-9]*$|xvd[a-z]+[0-9]*$|disk[0-9]+$|dm\-[0-9]+$</td><td>A regex of which devices to gather metrics for. Defaults to md, sd, xvd, disk, and dm devices</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

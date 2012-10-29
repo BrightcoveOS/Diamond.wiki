@@ -9,12 +9,13 @@ This class collects data on memory utilization
 
 * /proc/meminfo or psutil
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * detailed: Set to True to Collect all the nodes
- * enabled: Enable collecting these metrics
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>detailed</td><td></td><td>Set to True to Collect all the nodes</td><td></td></tr>
+<tr><td>enabled</td><td>True</td><td>Enable collecting these metrics</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

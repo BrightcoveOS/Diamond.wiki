@@ -7,15 +7,16 @@ Collect data from S.M.A.R.T.'s attribute reporting.
 
  * [smartmontools](http://sourceforge.net/apps/trac/smartmontools/wiki)
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * bin: The path to the smartctl binary
- * byte_unit: Default numeric output(s)
- * sudo_cmd: Path to sudo
- * use_sudo: Use sudo?
- * enabled: Enable collecting these metrics
- * devices: device regex to collect stats on
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>bin</td><td>smartctl</td><td>The path to the smartctl binary</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+<tr><td>sudo_cmd</td><td>/usr/bin/sudo</td><td>Path to sudo</td><td>str</td></tr>
+<tr><td>use_sudo</td><td>False</td><td>Use sudo?</td><td>bool</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>devices</td><td>^disk[0-9]$|^sd[a-z]$|^hd[a-z]$</td><td>device regex to collect stats on</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

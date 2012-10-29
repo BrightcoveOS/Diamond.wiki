@@ -8,15 +8,16 @@ Collect HAProxy Stats
  * urlparse
  * urllib2
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * ignore_servers: Ignore servers, just collect frontend and backend stats
- * user: Username
- * byte_unit: Default numeric output(s)
- * pass: Password
- * url: Url to stats in csv format
- * enabled: Enable collecting these metrics
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>ignore_servers</td><td>False</td><td>Ignore servers, just collect frontend and backend stats</td><td>bool</td></tr>
+<tr><td>user</td><td>admin</td><td>Username</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+<tr><td>pass</td><td>password</td><td>Password</td><td>str</td></tr>
+<tr><td>url</td><td>http://localhost/haproxy?stats;csv</td><td>Url to stats in csv format</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+</table>
 
 #### Example Output
 

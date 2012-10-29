@@ -18,14 +18,15 @@ Configuration is done by adding in extra keys like this
 
 We extract out the key after target_ and use it in the graphite node we push.
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * bin: The path to the ping binary
- * sudo_cmd: Path to sudo
- * use_sudo: Use sudo?
- * enabled: Enable collecting these metrics
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>bin</td><td>/bin/ping</td><td>The path to the ping binary</td><td>str</td></tr>
+<tr><td>sudo_cmd</td><td>/usr/bin/sudo</td><td>Path to sudo</td><td>str</td></tr>
+<tr><td>use_sudo</td><td>False</td><td>Use sudo?</td><td>bool</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

@@ -7,14 +7,15 @@ Collects data from RabbitMQ through the admin interface
 
  * pyrabbit
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * host: Hostname and port to collect from
- * password: Password
- * enabled: Enable collecting these metrics
- * user: Username
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>host</td><td>localhost:55672</td><td>Hostname and port to collect from</td><td>str</td></tr>
+<tr><td>password</td><td>guest</td><td>Password</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>user</td><td>guest</td><td>Username</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

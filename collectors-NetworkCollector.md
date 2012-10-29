@@ -8,13 +8,14 @@ using /proc/net/dev.
 
  * /proc/net/dev
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * interfaces: List of interface types to collect
- * enabled: Enable collecting these metrics
- * greedy: Greedy match interfaces
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>interfaces</td><td>eth, bond,</td><td>List of interface types to collect</td><td>list</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>greedy</td><td>true</td><td>Greedy match interfaces</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>megabit, megabyte,</td><td>Default numeric output(s)</td><td>list</td></tr>
+</table>
 
 #### Example Output
 

@@ -18,12 +18,13 @@ no metrics are collected.
 
  * [commands](http://docs.python.org/library/commands.html)
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * enabled: Enable collecting these metrics
- * scripts_path: Path to find the scripts to run
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>scripts_path</td><td>/etc/diamond/user_scripts/</td><td>Path to find the scripts to run</td><td>str</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

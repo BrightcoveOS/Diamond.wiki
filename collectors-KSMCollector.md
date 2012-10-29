@@ -13,12 +13,13 @@ It can be enabled, if compiled into your kernel, by echoing 1 to
  * KSM built into your kernel. It does not have to be enabled, but the stats
  will be less than useful if it isn't:-)
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * ksm_path: location where KSM kernel data can be found
- * enabled: Enable collecting these metrics
- * byte_unit: Default numeric output(s)
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>ksm_path</td><td>/sys/kernel/mm/ksm</td><td>location where KSM kernel data can be found</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+</table>
 
 #### Example Output
 

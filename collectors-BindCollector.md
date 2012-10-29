@@ -8,22 +8,23 @@ Collects stats from bind 9.5's statistics server
  * [bind 9.5](http://www.isc.org/software/bind/new-features/9.5)
     configured with libxml2 and statistics-channels
 
-#### Options
+#### Options - [Generic Options](Configuration)
 
- * [Generic Options](Configuration)
- * publish_view_meta: 
- * host: 
- * publish_view_bind: 
- * byte_unit: Default numeric output(s)
- * enabled: Enable collecting these metrics
- * port: 
- * publish: Available stats: 
- - resolver (Per-view resolver and cache statistics) 
- - server (Incoming requests and their answers) 
- - zonemgmt (Zone management requests/responses)
- - sockets (Socket statistics) 
- - memory (Global memory usage) 
-
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>publish_view_meta</td><td>False</td><td></td><td>bool</td></tr>
+<tr><td>host</td><td>localhost</td><td></td><td>str</td></tr>
+<tr><td>publish_view_bind</td><td>False</td><td></td><td>bool</td></tr>
+<tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>port</td><td>8080</td><td></td><td>int</td></tr>
+<tr><td>publish</td><td>resolver, server, zonemgmt, sockets, memory,</td><td>Available stats: <br>
+ - resolver (Per-view resolver and cache statistics) <br>
+ - server (Incoming requests and their answers) <br>
+ - zonemgmt (Zone management requests/responses)<br>
+ - sockets (Socket statistics) <br>
+ - memory (Global memory usage) <br>
+</td><td>list</td></tr>
+</table>
 
 #### Example Output
 
