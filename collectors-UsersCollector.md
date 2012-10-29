@@ -16,6 +16,8 @@ Collects the number of users logged in and shells per user
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.kormoc 2
+servers.hostname.root 3
+servers.hostname.total 5
 ```
 
