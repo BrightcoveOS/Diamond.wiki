@@ -14,11 +14,12 @@ apcuspd in NIS mode.
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
-<tr><td>metrics</td><td>LINEV, LOADPCT, BCHARGE, TIMELEFT, BATTV, NUMXFERS, TONBATT, MAXLINEV, MINLINEV, OUTPUTV, ITEMP, LINEFREQ, CUMONBATT,</td><td>List of metrics. Valid metric keys can be found at (http://www.apcupsd.com/manual/manual.html#status-report-fields)</td><td>list</td></tr>
-<tr><td>hostname</td><td>localhost</td><td>Hostname to collect from</td><td>str</td></tr>
-<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
-<tr><td>port</td><td>3551</td><td>port to collect from. defaults to 3551</td><td>int</td></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>hostname</td><td>localhost</td><td>Hostname to collect from</td><td>str</td></tr>
+<tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics</td><td>LINEV, LOADPCT, BCHARGE, TIMELEFT, BATTV, NUMXFERS, TONBATT, MAXLINEV, MINLINEV, OUTPUTV, ITEMP, LINEFREQ, CUMONBATT,</td><td>List of metrics. Valid metric keys can be found [here](http://www.apcupsd.com/manual/manual.html#status-report-fields)</td><td>list</td></tr>
+<tr><td>port</td><td>3551</td><td>port to collect from. defaults to 3551</td><td>int</td></tr>
 </table>
 
 #### Example Output
