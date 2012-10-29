@@ -19,11 +19,11 @@ Collect stats from Apache HTTPD server using mod_status
 #### Example Output
 
 ```
-servers.hostname.BusyWorkers 9
-servers.hostname.BytesPerReq 5418
-servers.hostname.BytesPerSec 165
-servers.hostname.IdleWorkers 0
-servers.hostname.ReqPerSec 0
-servers.hostname.TotalAccesses 8314
+servers.hostname.httpd.BusyWorkers 9
+servers.hostname.httpd.BytesPerReq 5418
+servers.hostname.httpd.BytesPerSec 165
+servers.hostname.httpd.IdleWorkers 0
+servers.hostname.httpd.ReqPerSec 0
+servers.hostname.httpd.TotalAccesses 8314
 ```
 

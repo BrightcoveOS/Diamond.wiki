@@ -19,6 +19,6 @@ Collect the emails in the postfix queue
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.postqueue.count 3
 ```
 

@@ -16,10 +16,10 @@ The CPUCollector collects CPU utilization metric using /proc/stat.
 #### Example Output
 
 ```
-servers.hostname.total.idle 2440.8
-servers.hostname.total.iowait 0.2
-servers.hostname.total.nice 0.0
-servers.hostname.total.system 0.2
-servers.hostname.total.user 0.4
+servers.hostname.cpu.total.idle 2440.8
+servers.hostname.cpu.total.iowait 0.2
+servers.hostname.cpu.total.nice 0.0
+servers.hostname.cpu.total.system 0.2
+servers.hostname.cpu.total.user 0.4
 ```
 

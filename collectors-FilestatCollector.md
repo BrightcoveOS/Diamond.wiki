@@ -16,8 +16,8 @@ Uses /proc/sys/fs/file-nr to collect data on number of open files
 #### Example Output
 
 ```
-servers.hostname.assigned 576
-servers.hostname.max 4835852
-servers.hostname.unused 0
+servers.hostname.files.assigned 576
+servers.hostname.files.max 4835852
+servers.hostname.files.unused 0
 ```
 

@@ -23,12 +23,12 @@ apcuspd in NIS mode.
 #### Example Output
 
 ```
-servers.hostname.localhost.BATTV 27.3
-servers.hostname.localhost.BCHARGE 100.0
-servers.hostname.localhost.LINEV 124.0
-servers.hostname.localhost.LOADPCT 5.0
-servers.hostname.localhost.NUMXFERS 0.0
-servers.hostname.localhost.TIMELEFT 73.9
-servers.hostname.localhost.TONBATT 0.0
+servers.hostname.apcupsd.localhost.BATTV 27.3
+servers.hostname.apcupsd.localhost.BCHARGE 100.0
+servers.hostname.apcupsd.localhost.LINEV 124.0
+servers.hostname.apcupsd.localhost.LOADPCT 5.0
+servers.hostname.apcupsd.localhost.NUMXFERS 0.0
+servers.hostname.apcupsd.localhost.TIMELEFT 73.9
+servers.hostname.apcupsd.localhost.TONBATT 0.0
 ```
 

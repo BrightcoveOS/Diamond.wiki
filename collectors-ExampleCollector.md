@@ -59,6 +59,6 @@ class.  For example, a collector called
 #### Example Output
 
 ```
-servers.hostname.my.example.metric 42
+servers.hostname.example.my.example.metric 42
 ```
 

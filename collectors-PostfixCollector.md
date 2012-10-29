@@ -23,6 +23,8 @@ get realtime cumulative stats.
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.postfix.clients.127_0_0_1 1
+servers.hostname.postfix.send.resp_codes.2_0_0 5
+servers.hostname.postfix.send.status.sent 4
 ```
 

@@ -16,13 +16,13 @@ Uses /proc/net/sockstat to collect data on number of open sockets
 #### Example Output
 
 ```
-servers.hostname.tcp_alloc 13
-servers.hostname.tcp_inuse 10
-servers.hostname.tcp_mem 1
-servers.hostname.tcp_orphan 0
-servers.hostname.tcp_tw 1
-servers.hostname.udp_inuse 0
-servers.hostname.udp_mem 0
-servers.hostname.used 118
+servers.hostname.sockets.tcp_alloc 13
+servers.hostname.sockets.tcp_inuse 10
+servers.hostname.sockets.tcp_mem 1
+servers.hostname.sockets.tcp_orphan 0
+servers.hostname.sockets.tcp_tw 1
+servers.hostname.sockets.udp_inuse 0
+servers.hostname.sockets.udp_mem 0
+servers.hostname.sockets.used 118
 ```
 

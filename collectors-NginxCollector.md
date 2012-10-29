@@ -37,12 +37,12 @@ following content:
 #### Example Output
 
 ```
-servers.hostname.act_reads 2
-servers.hostname.act_waits 0
-servers.hostname.act_writes 1
-servers.hostname.active_connections 3
-servers.hostname.conn_accepted 396396
-servers.hostname.conn_handled 396396
-servers.hostname.req_handled 396396
+servers.hostname.nginx.act_reads 2
+servers.hostname.nginx.act_waits 0
+servers.hostname.nginx.act_writes 1
+servers.hostname.nginx.active_connections 3
+servers.hostname.nginx.conn_accepted 396396
+servers.hostname.nginx.conn_handled 396396
+servers.hostname.nginx.req_handled 396396
 ```
 

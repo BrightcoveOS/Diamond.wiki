@@ -18,17 +18,17 @@ Collect the elasticsearch stats for the local node
 #### Example Output
 
 ```
-servers.hostname.disk.reads.count 55996
-servers.hostname.disk.reads.size 1235387392
-servers.hostname.disk.writes.count 5808198
-servers.hostname.disk.writes.size 23287275520
-servers.hostname.http.current 1
-servers.hostname.indices.datastore.size 22724243633
-servers.hostname.indices.docs.count 11968062
-servers.hostname.indices.docs.deleted 2692068
-servers.hostname.process.cpu.percent 58
-servers.hostname.process.mem.resident 5192126464
-servers.hostname.process.mem.share 11075584
-servers.hostname.process.mem.virtual 7109668864
+servers.hostname.elasticsearch.disk.reads.count 55996
+servers.hostname.elasticsearch.disk.reads.size 1235387392
+servers.hostname.elasticsearch.disk.writes.count 5808198
+servers.hostname.elasticsearch.disk.writes.size 23287275520
+servers.hostname.elasticsearch.http.current 1
+servers.hostname.elasticsearch.indices.datastore.size 22724243633
+servers.hostname.elasticsearch.indices.docs.count 11968062
+servers.hostname.elasticsearch.indices.docs.deleted 2692068
+servers.hostname.elasticsearch.process.cpu.percent 58
+servers.hostname.elasticsearch.process.mem.resident 5192126464
+servers.hostname.elasticsearch.process.mem.share 11075584
+servers.hostname.elasticsearch.process.mem.virtual 7109668864
 ```
 

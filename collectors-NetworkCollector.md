@@ -19,9 +19,9 @@ using /proc/net/dev.
 #### Example Output
 
 ```
-servers.hostname.eth0.rx_megabyte (2.504, 2)
-servers.hostname.eth0.tx_megabyte (4.707, 2)
-servers.hostname.eth1.rx_megabyte (0.0, 2)
-servers.hostname.eth1.tx_megabyte (0.0, 2)
+servers.hostname.network.eth0.rx_megabyte (2.504, 2)
+servers.hostname.network.eth0.tx_megabyte (4.707, 2)
+servers.hostname.network.eth1.rx_megabyte (0.0, 2)
+servers.hostname.network.eth1.tx_megabyte (0.0, 2)
 ```
 

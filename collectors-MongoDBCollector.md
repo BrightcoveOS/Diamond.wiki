@@ -18,7 +18,7 @@ values are ignored.
 #### Example Output
 
 ```
-servers.hostname.db_keys.db_nested_key 1
-servers.hostname.dbkey 2
+servers.hostname.mongo.db_keys.db_nested_key 1
+servers.hostname.mongo.dbkey 2
 ```
 

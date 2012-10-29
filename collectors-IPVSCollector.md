@@ -19,9 +19,9 @@ Shells out to get ipvs statistics, which may or may not require sudo access
 #### Example Output
 
 ```
-servers.hostname.172_16_1_56:443.10_68_15_66:443.conns 59
-servers.hostname.172_16_1_56:443.10_68_15_66:443.outbytes 216873
-servers.hostname.172_16_1_56:443.total.conns 59
-servers.hostname.172_16_1_56:80.total.conns 116
+servers.hostname.ipvs.172_16_1_56:443.10_68_15_66:443.conns 59
+servers.hostname.ipvs.172_16_1_56:443.10_68_15_66:443.outbytes 216873
+servers.hostname.ipvs.172_16_1_56:443.total.conns 59
+servers.hostname.ipvs.172_16_1_56:80.total.conns 116
 ```
 

@@ -16,14 +16,14 @@ Collects data for Resque Web
 #### Example Output
 
 ```
-servers.hostname.failed.total 38667
-servers.hostname.pending.current 2
-servers.hostname.processed.total 11686516
-servers.hostname.queue.low.current 4
-servers.hostname.queue.mail.current 3
-servers.hostname.queue.normal.current 1
-servers.hostname.queue.realtime.current 9
-servers.hostname.workers.current 9
-servers.hostname.working.current 2
+servers.hostname.resqueweb.failed.total 38667
+servers.hostname.resqueweb.pending.current 2
+servers.hostname.resqueweb.processed.total 11686516
+servers.hostname.resqueweb.queue.low.current 4
+servers.hostname.resqueweb.queue.mail.current 3
+servers.hostname.resqueweb.queue.normal.current 1
+servers.hostname.resqueweb.queue.realtime.current 9
+servers.hostname.resqueweb.workers.current 9
+servers.hostname.resqueweb.working.current 2
 ```
 

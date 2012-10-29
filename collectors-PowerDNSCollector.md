@@ -20,27 +20,27 @@ pdns_control binary.
 #### Example Output
 
 ```
-servers.hostname.corrupt-packets 1.0
-servers.hostname.deferred-cache-inserts 2.0
-servers.hostname.deferred-cache-lookup 3.0
-servers.hostname.latency 4.0
-servers.hostname.packetcache-hit 5.0
-servers.hostname.packetcache-miss 6.0
-servers.hostname.packetcache-size 7.0
-servers.hostname.qsize-q 8.0
-servers.hostname.query-cache-hit 9.0
-servers.hostname.query-cache-miss 10.0
-servers.hostname.recursing-answers 11.0
-servers.hostname.recursing-questions 12.0
-servers.hostname.servfail-packets 13.0
-servers.hostname.tcp-answers 14.0
-servers.hostname.tcp-queries 15.0
-servers.hostname.timedout-packets 16.0
-servers.hostname.udp-answers 17.0
-servers.hostname.udp-queries 18.0
-servers.hostname.udp4-answers 19.0
-servers.hostname.udp4-queries 20.0
-servers.hostname.udp6-answers 21.0
-servers.hostname.udp6-queries 22.0
+servers.hostname.powerdns.corrupt-packets 1.0
+servers.hostname.powerdns.deferred-cache-inserts 2.0
+servers.hostname.powerdns.deferred-cache-lookup 3.0
+servers.hostname.powerdns.latency 4.0
+servers.hostname.powerdns.packetcache-hit 5.0
+servers.hostname.powerdns.packetcache-miss 6.0
+servers.hostname.powerdns.packetcache-size 7.0
+servers.hostname.powerdns.qsize-q 8.0
+servers.hostname.powerdns.query-cache-hit 9.0
+servers.hostname.powerdns.query-cache-miss 10.0
+servers.hostname.powerdns.recursing-answers 11.0
+servers.hostname.powerdns.recursing-questions 12.0
+servers.hostname.powerdns.servfail-packets 13.0
+servers.hostname.powerdns.tcp-answers 14.0
+servers.hostname.powerdns.tcp-queries 15.0
+servers.hostname.powerdns.timedout-packets 16.0
+servers.hostname.powerdns.udp-answers 17.0
+servers.hostname.powerdns.udp-queries 18.0
+servers.hostname.powerdns.udp4-answers 19.0
+servers.hostname.powerdns.udp4-queries 20.0
+servers.hostname.powerdns.udp6-answers 21.0
+servers.hostname.powerdns.udp6-queries 22.0
 ```
 

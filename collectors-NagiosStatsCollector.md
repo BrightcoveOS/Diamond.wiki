@@ -20,32 +20,32 @@ Shells out to get nagios statistics, which may or may not require sudo access
 #### Example Output
 
 ```
-servers.hostname.AVGACTHSTEXT 4037
-servers.hostname.AVGACTHSTLAT 196
-servers.hostname.AVGACTSVCEXT 340
-servers.hostname.AVGACTSVCLAT 242
-servers.hostname.NUMACTHSTCHECKS5M 56
-servers.hostname.NUMACTSVCCHECKS5M 1101
-servers.hostname.NUMCACHEDHSTCHECKS5M 1
-servers.hostname.NUMCACHEDSVCCHECKS5M 0
-servers.hostname.NUMHSTACTCHK5M 56
-servers.hostname.NUMHSTDOWN 0
-servers.hostname.NUMHSTPSVCHK5M 0
-servers.hostname.NUMHSTUNR 0
-servers.hostname.NUMHSTUP 63
-servers.hostname.NUMOACTHSTCHECKS5M 1
-servers.hostname.NUMOACTSVCCHECKS5M 0
-servers.hostname.NUMPARHSTCHECKS5M 55
-servers.hostname.NUMPSVHSTCHECKS5M 0
-servers.hostname.NUMPSVSVCCHECKS5M 0
-servers.hostname.NUMSACTHSTCHECKS5M 55
-servers.hostname.NUMSACTSVCCHECKS5M 1101
-servers.hostname.NUMSERHSTCHECKS5M 0
-servers.hostname.NUMSVCACTCHK5M 541
-servers.hostname.NUMSVCCRIT 7
-servers.hostname.NUMSVCOK 1409
-servers.hostname.NUMSVCPSVCHK5M 0
-servers.hostname.NUMSVCUNKN 0
-servers.hostname.NUMSVCWARN 3
+servers.hostname.nagiosstats.AVGACTHSTEXT 4037
+servers.hostname.nagiosstats.AVGACTHSTLAT 196
+servers.hostname.nagiosstats.AVGACTSVCEXT 340
+servers.hostname.nagiosstats.AVGACTSVCLAT 242
+servers.hostname.nagiosstats.NUMACTHSTCHECKS5M 56
+servers.hostname.nagiosstats.NUMACTSVCCHECKS5M 1101
+servers.hostname.nagiosstats.NUMCACHEDHSTCHECKS5M 1
+servers.hostname.nagiosstats.NUMCACHEDSVCCHECKS5M 0
+servers.hostname.nagiosstats.NUMHSTACTCHK5M 56
+servers.hostname.nagiosstats.NUMHSTDOWN 0
+servers.hostname.nagiosstats.NUMHSTPSVCHK5M 0
+servers.hostname.nagiosstats.NUMHSTUNR 0
+servers.hostname.nagiosstats.NUMHSTUP 63
+servers.hostname.nagiosstats.NUMOACTHSTCHECKS5M 1
+servers.hostname.nagiosstats.NUMOACTSVCCHECKS5M 0
+servers.hostname.nagiosstats.NUMPARHSTCHECKS5M 55
+servers.hostname.nagiosstats.NUMPSVHSTCHECKS5M 0
+servers.hostname.nagiosstats.NUMPSVSVCCHECKS5M 0
+servers.hostname.nagiosstats.NUMSACTHSTCHECKS5M 55
+servers.hostname.nagiosstats.NUMSACTSVCCHECKS5M 1101
+servers.hostname.nagiosstats.NUMSERHSTCHECKS5M 0
+servers.hostname.nagiosstats.NUMSVCACTCHK5M 541
+servers.hostname.nagiosstats.NUMSVCCRIT 7
+servers.hostname.nagiosstats.NUMSVCOK 1409
+servers.hostname.nagiosstats.NUMSVCPSVCHK5M 0
+servers.hostname.nagiosstats.NUMSVCUNKN 0
+servers.hostname.nagiosstats.NUMSVCWARN 3
 ```
 
