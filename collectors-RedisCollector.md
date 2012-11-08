@@ -18,7 +18,7 @@ of this collector.
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
-<tr><td>databases</td><td>16</td><td></td><td>int</td></tr>
+<tr><td>databases</td><td>16</td><td>how many database instances to collect</td><td>int</td></tr>
 <tr><td>db</td><td>0</td><td></td><td>int</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>host</td><td>localhost</td><td>Hostname to collect from</td><td>str</td></tr>

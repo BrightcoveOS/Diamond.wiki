@@ -5,6 +5,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [ApcupsdCollector](collectors-ApcupsdCollector)
  - [BindCollector](collectors-BindCollector)
  - [CPUCollector](collectors-CPUCollector) <sup>♦</sup>
+ - [CephCollector](collectors-CephCollector)
  - [ConnTrackCollector](collectors-ConnTrackCollector)
  - [DiskSpaceCollector](collectors-DiskSpaceCollector) <sup>♦</sup>
  - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
