@@ -6,6 +6,7 @@
  - [GraphitePickleHandler](handler-GraphitePickleHandler)
  - [LibratoHandler](handler-LibratoHandler)
  - [NullHandler](handler-NullHandler)
+ - [RiemannHandler](handler-RiemannHandler)
  - [SentryHandler](handler-SentryHandler)
  - [StatsdHandler](handler-StatsdHandler)
  - [StatsiteHandler](handler-StatsiteHandler)
