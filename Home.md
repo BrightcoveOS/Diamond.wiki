@@ -9,7 +9,10 @@ it features an API for implementing custom collectors for gathering metrics from
 ## [Configuration](wiki/Configuration)
 
 ## [Collectors](wiki/Collectors)
+## [Custom Collectors](wiki/CustomCollectors)
 ## [Handlers](wiki/Handlers)
 
+
 ## [Coding Standards](wiki/CodingStandards)
+
 ## [Contributors](https://github.com/BrightcoveOS/Diamond/graphs/contributors)
