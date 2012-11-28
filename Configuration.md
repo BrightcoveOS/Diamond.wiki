@@ -82,3 +82,35 @@ Every collector has some default options
    * uname_short = Similar to uname -n, but only the first part
    * uname_rev   = uname -r in reverse (com.example.www)
    * none        = no hostname autodetection. just use the statically defined hostname
+
+Enable / Disable Collector
+===
+
+Diamond collectors that require a separate configuration file should place a
+.conf file in /etc/diamond/collectors/.
+The configuration file name should match the name of the diamond collector
+class.  For example, a collector called
+*examplecollector.ExampleCollector* could have its configuration file placed in
+/etc/diamond/collectors/ExampleCollector.conf
+
+
+Example:
+Enable HttpdCollector
+Create a file HttpdCollector.conf and set 
+```
+enabled = True
+```
+
+To verify if enabled or not :
+```
+diamond-setup --print -C HttpdCollector
+```
+
+Incase you wish to create the conf file using a setup run the command :
+```
+diamond-setup -C HttpdCollector
+```
+
+You can add more settings for the Collector in the same file.
+
+Make sure to restart diamond deamon and wait at least 3 collection cycles.
