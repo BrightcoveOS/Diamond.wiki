@@ -3,6 +3,7 @@
 Note that the default collectors are noted via the super-script symbol <sup>♦</sup>.
 
  - [ApcupsdCollector](collectors-ApcupsdCollector)
+ - [BeanstalkdCollector](collectors-BeanstalkdCollector)
  - [BindCollector](collectors-BindCollector)
  - [CPUCollector](collectors-CPUCollector) <sup>♦</sup>
  - [CephCollector](collectors-CephCollector)

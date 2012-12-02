@@ -32,5 +32,6 @@ no metrics are collected.
 ```
 servers.hostname.example.1 42
 servers.hostname.example.2 24
+servers.hostname.example.3 12.1212
 ```
 
