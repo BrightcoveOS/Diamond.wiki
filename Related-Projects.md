@@ -3,3 +3,4 @@ Diamond Related Projects
  * [puppet-diamond](https://github.com/vimeo/puppet-diamond) - diamond module for puppet
  * [chef-diamond](https://github.com/CBarraford/diamond_cookbook) - diamond cookbook for chef (Reported Broken)
  * [chef-diamond](https://github.com/damm/diamond) - Alternative diamond cookbook for chef (Reported Broken)
+ * [graph-explorer](https://github.com/Dieterbe/graph-explorer) - graphite dashboard that comes with templates  meant to match diamond plugins
