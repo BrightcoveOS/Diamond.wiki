@@ -11,5 +11,6 @@
  - [StatsdHandler](handler-StatsdHandler)
  - [StatsiteHandler](handler-StatsiteHandler)
  - [TSDBHandler](handler-TSDBHandler)
+ - [TestRiemannHandler](handler-TestRiemannHandler)
  - [rmqHandler](handler-rmqHandler)
  - [zmqHandler](handler-zmqHandler)

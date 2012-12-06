@@ -7,12 +7,11 @@ using /proc/net/dev.
 #### Dependencies
 
  * /proc/net/dev
- * psutil #Python Module.
 
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
-<tr><td>byte_unit</td><td>megabit, megabyte,</td><td>Default numeric output(s)</td><td>list</td></tr>
+<tr><td>byte_unit</td><td>bit, byte,</td><td>Default numeric output(s)</td><td>list</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>greedy</td><td>true</td><td>Greedy match interfaces</td><td>str</td></tr>
 <tr><td>interfaces</td><td>eth, bond, em,</td><td>List of interface types to collect</td><td>list</td></tr>
