@@ -10,6 +10,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [ConnTrackCollector](collectors-ConnTrackCollector)
  - [DiskSpaceCollector](collectors-DiskSpaceCollector) <sup>♦</sup>
  - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
+ - [DropwizardCollector](collectors-DropwizardCollector)
  - [ElasticSearchCollector](collectors-ElasticSearchCollector)
  - [ExampleCollector](collectors-ExampleCollector)
  - [EximCollector](collectors-EximCollector)
