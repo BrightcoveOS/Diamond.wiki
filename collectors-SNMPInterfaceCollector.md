@@ -45,6 +45,7 @@ you need modify your graphite data retentions to handle this properly.
     port = 161
     community = public
 ```
+
 Note: If you modify the SNMPInterfaceCollector configuration, you will need to
 restart diamond.
 

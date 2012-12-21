@@ -38,6 +38,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [NginxCollector](collectors-NginxCollector)
  - [OneWireCollector](collectors-OneWireCollector)
  - [OpenVPNCollector](collectors-OpenVPNCollector)
+ - [OpenstackSwiftCollector](collectors-OpenstackSwiftCollector)
  - [PingCollector](collectors-PingCollector)
  - [PostfixCollector](collectors-PostfixCollector)
  - [PostgresqlCollector](collectors-PostgresqlCollector)
