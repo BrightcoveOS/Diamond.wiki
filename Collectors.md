@@ -58,6 +58,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SoftInterruptCollector](collectors-SoftInterruptCollector)
  - [StatsCollector](collectors-StatsCollector)
  - [TCPCollector](collectors-TCPCollector)
+ - [UDPCollector](collectors-UDPCollector)
  - [UPSCollector](collectors-UPSCollector)
  - [UserScriptsCollector](collectors-UserScriptsCollector)
  - [UsersCollector](collectors-UsersCollector)
