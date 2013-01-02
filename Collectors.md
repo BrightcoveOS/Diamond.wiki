@@ -44,6 +44,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [PostgresqlCollector](collectors-PostgresqlCollector)
  - [PostqueueCollector](collectors-PostqueueCollector)
  - [PowerDNSCollector](collectors-PowerDNSCollector)
+ - [ProcessMemoryCollector](collectors-ProcessMemoryCollector)
  - [ProcessStatCollector](collectors-ProcessStatCollector)
  - [PuppetDashboardCollector](collectors-PuppetDashboardCollector)
  - [RabbitMQCollector](collectors-RabbitMQCollector)
