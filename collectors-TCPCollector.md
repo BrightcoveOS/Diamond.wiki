@@ -177,7 +177,7 @@ flag.</td></tr>
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
-<tr><td>allowed_names</td><td>ListenOverflows, ListenDrops, TCPLoss, TCPTimeouts, TCPFastRetrans, TCPLostRetransmit, TCPForwardRetrans, TCPSlowStartRetrans, CurrEstab, TCPAbortOnMemory, TCPBacklogDrop, AttemptFails, EstabResets, InErrs</td><td>list of entries to collect, empty to collect all</td><td>str</td></tr>
+<tr><td>allowed_names</td><td>ListenOverflows, ListenDrops, TCPLoss, TCPTimeouts, TCPFastRetrans, TCPLostRetransmit, TCPForwardRetrans, TCPSlowStartRetrans, CurrEstab, TCPAbortOnMemory, TCPBacklogDrop, AttemptFails, EstabResets, InErrs, ActiveOpens, PassiveOpens</td><td>list of entries to collect, empty to collect all</td><td>str</td></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
@@ -189,7 +189,7 @@ flag.</td></tr>
 servers.hostname.tcp.ActiveOpens 0.0
 servers.hostname.tcp.ArpFilter 0.0
 servers.hostname.tcp.AttemptFails 0.0
-servers.hostname.tcp.CurrEstab 0.0
+servers.hostname.tcp.CurrEstab 3.0
 servers.hostname.tcp.DelayedACKLocked 144.0
 servers.hostname.tcp.DelayedACKLost 10118.0
 servers.hostname.tcp.DelayedACKs 125491.0
@@ -201,7 +201,7 @@ servers.hostname.tcp.InSegs 1.0
 servers.hostname.tcp.ListenDrops 0.0
 servers.hostname.tcp.ListenOverflows 0.0
 servers.hostname.tcp.LockDroppedIcmps 4.0
-servers.hostname.tcp.MaxConn 0.0
+servers.hostname.tcp.MaxConn -1.0
 servers.hostname.tcp.OfoPruned 0.0
 servers.hostname.tcp.OutOfWindowIcmps 10.0
 servers.hostname.tcp.OutRsts 0.0

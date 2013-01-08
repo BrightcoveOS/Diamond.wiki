@@ -46,10 +46,12 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [PowerDNSCollector](collectors-PowerDNSCollector)
  - [ProcessMemoryCollector](collectors-ProcessMemoryCollector)
  - [ProcessStatCollector](collectors-ProcessStatCollector)
+ - [PuppetDBCollector](collectors-PuppetDBCollector)
  - [PuppetDashboardCollector](collectors-PuppetDashboardCollector)
  - [RabbitMQCollector](collectors-RabbitMQCollector)
  - [RedisCollector](collectors-RedisCollector)
  - [ResqueWebCollector](collectors-ResqueWebCollector)
+ - [S3BucketCollector](collectors-S3BucketCollector) <sup>♦</sup>
  - [SNMPCollector](collectors-SNMPCollector)
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
  - [ServerTechPDUCollector](collectors-ServerTechPDUCollector)
