@@ -22,6 +22,20 @@ reports their current metrics.
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.swiftrecon.object.async_pending 0
+servers.hostname.swiftrecon.object.object_auditor_stats_ALL.audit_time 301695.104758
+servers.hostname.swiftrecon.object.object_auditor_stats_ALL.bytes_processed 24799969235
+servers.hostname.swiftrecon.object.object_auditor_stats_ALL.errors 0
+servers.hostname.swiftrecon.object.object_auditor_stats_ALL.passes 43887
+servers.hostname.swiftrecon.object.object_auditor_stats_ALL.quarantined 0
+servers.hostname.swiftrecon.object.object_auditor_stats_ALL.start_time 1357979417.1
+servers.hostname.swiftrecon.object.object_auditor_stats_ZBF.audit_time 152991.464428
+servers.hostname.swiftrecon.object.object_auditor_stats_ZBF.bytes_processed 0
+servers.hostname.swiftrecon.object.object_auditor_stats_ZBF.errors 0
+servers.hostname.swiftrecon.object.object_auditor_stats_ZBF.passes 99350
+servers.hostname.swiftrecon.object.object_auditor_stats_ZBF.quarantined 0
+servers.hostname.swiftrecon.object.object_auditor_stats_ZBF.start_time 1357979462.62
+servers.hostname.swiftrecon.object.object_replication_time 2409.80606843
+servers.hostname.swiftrecon.object.object_updater_sweep 0.767723798752
 ```
 
