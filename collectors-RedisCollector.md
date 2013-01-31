@@ -1,7 +1,7 @@
 RedisCollector
 =====
 
-Collects data from a Redis Server
+Collects data from one or more Redis Servers
 
 #### Dependencies
 
@@ -14,6 +14,26 @@ having the python library called redis and this collector's module being called
 redis, so we use an odd name for this collector. This doesn't affect the usage
 of this collector.
 
+Example config file RedisCollector.conf
+
+```
+enabled=True
+host=redis.example.com
+port=16379
+```
+
+or for multi-instance mode:
+
+```
+enabled=True
+instances = nick1@host1:port1, nick2@host2:port2, ...
+```
+
+Note: when using the host/port config mode, the port number is used in
+the metric key. When using the multi-instance mode, the nick will be used.
+If not specified the port will be used.
+
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
@@ -22,8 +42,10 @@ of this collector.
 <tr><td>db</td><td>0</td><td></td><td>int</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>host</td><td>localhost</td><td>Hostname to collect from</td><td>str</td></tr>
+<tr><td>instances</td><td>,</td><td>Redis addresses, comma separated, syntax: nick1@host:port, nick2@:port or nick3@host</td><td>list</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 <tr><td>port</td><td>6379</td><td>Port number to collect from</td><td>int</td></tr>
+<tr><td>timeout</td><td>5</td><td>Socket timeout</td><td>int</td></tr>
 </table>
 
 #### Example Output

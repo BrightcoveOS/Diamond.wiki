@@ -16,6 +16,12 @@ GRANT SUPER ON *.* TO 'user'@'hostname' IDENTIFIED BY
 'password';
 ```
 
+ * For innodb engine status on MySQL versions 5.1.24+
+```
+GRANT PROCESS ON *.* TO 'user'@'hostname' IDENTIFIED BY
+'password';
+```
+
 #### Dependencies
 
  * MySQLdb

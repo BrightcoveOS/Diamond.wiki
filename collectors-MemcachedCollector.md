@@ -63,6 +63,7 @@ servers.hostname.memcached.localhost.incr_misses 0.0
 servers.hostname.memcached.localhost.limit_maxbytes 67108864.0
 servers.hostname.memcached.localhost.listen_disabled_num 0.0
 servers.hostname.memcached.localhost.reclaimed 0.0
+servers.hostname.memcached.localhost.repcached_qi_free 0.0
 servers.hostname.memcached.localhost.reserved_fds 20.0
 servers.hostname.memcached.localhost.rusage_system 0.195071
 servers.hostname.memcached.localhost.rusage_user 0.231516

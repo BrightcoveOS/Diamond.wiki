@@ -8,6 +8,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [CPUCollector](collectors-CPUCollector) <sup>♦</sup>
  - [CephCollector](collectors-CephCollector)
  - [ConnTrackCollector](collectors-ConnTrackCollector)
+ - [CpuAcctCgroupCollector](collectors-CpuAcctCgroupCollector)
  - [DiskSpaceCollector](collectors-DiskSpaceCollector) <sup>♦</sup>
  - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
  - [DropwizardCollector](collectors-DropwizardCollector)
@@ -26,6 +27,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [LMSensorsCollector](collectors-LMSensorsCollector)
  - [LoadAverageCollector](collectors-LoadAverageCollector) <sup>♦</sup>
  - [MemcachedCollector](collectors-MemcachedCollector)
+ - [MemoryCgroupCollector](collectors-MemoryCgroupCollector)
  - [MemoryCollector](collectors-MemoryCollector) <sup>♦</sup>
  - [MongoDBCollector](collectors-MongoDBCollector)
  - [MonitCollector](collectors-MonitCollector)
