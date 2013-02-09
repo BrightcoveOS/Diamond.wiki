@@ -62,6 +62,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector) <sup>♦</sup>
  - [SoftInterruptCollector](collectors-SoftInterruptCollector)
+ - [SquidCollector](collectors-SquidCollector)
  - [StatsCollector](collectors-StatsCollector)
  - [TCPCollector](collectors-TCPCollector)
  - [UDPCollector](collectors-UDPCollector)

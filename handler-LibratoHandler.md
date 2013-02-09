@@ -7,8 +7,7 @@ operations more fun and efficient.
 
 #### Dependencies
 
- * SimpleJson
- * [requests](http://docs.python-requests.org/)
+ * [librato-metrics](https://github.com/librato/python-librato)
 
 #### Configuration
 
