@@ -50,7 +50,7 @@ servers.hostname.iostat.sda.writes_kilobyte 32.0
 servers.hostname.iostat.sda.writes_merged 5.0
 servers.hostname.iostat.sda.writes_milliseconds 0.0
 servers.hostname.iostat.sda.writes_per_second 0.3
-servers.hostname.iostat.sdb.average_queue_length 495700.0
+servers.hostname.iostat.sdb.average_queue_length 0.7492
 servers.hostname.iostat.sdb.average_request_size_kilobyte 6.3
 servers.hostname.iostat.sdb.await 0.8
 servers.hostname.iostat.sdb.concurrent_io 0.5
@@ -67,7 +67,7 @@ servers.hostname.iostat.sdb.reads_merged 0.0
 servers.hostname.iostat.sdb.reads_milliseconds 7163.0
 servers.hostname.iostat.sdb.reads_per_second 116.4
 servers.hostname.iostat.sdb.service_time 0.5
-servers.hostname.iostat.sdb.util_percentage 495.7
+servers.hostname.iostat.sdb.util_percentage 49.57
 servers.hostname.iostat.sdb.write_kilobyte_per_second 3914.3
 servers.hostname.iostat.sdb.write_requests_merged_per_second 201.7
 servers.hostname.iostat.sdb.writes 8050.0
