@@ -26,7 +26,7 @@ To run this collector in test mode you can invoke the diamond server with the
 -r option and specify the collector path.
 
 ```
-diamond -f -v -r path/to/ExampleCollector.py -c conf/diamond.conf.example
+diamond -f -r path/to/ExampleCollector.py -c conf/diamond.conf.example
 ```
 
 For detailed description and example please take a look at the example collector in the Collectors Directory.
