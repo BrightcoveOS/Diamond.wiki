@@ -15,6 +15,7 @@ values are ignored.
 <tr><td>databases</td><td>.*</td><td>A regex of which databases to gather metrics for. Defaults to all databases.</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>host</td><td>localhost</td><td>Hostname</td><td>str</td></tr>
+<tr><td>ignore_collections</td><td>^tmp\.mr\.</td><td>A regex of which collections to ignore. MapReduce temporary collections (tmp.mr.*) are ignored by default.</td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 </table>
 

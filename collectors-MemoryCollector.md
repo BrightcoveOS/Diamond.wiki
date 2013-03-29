@@ -26,6 +26,7 @@ servers.hostname.memory.Dirty 24748
 servers.hostname.memory.Inactive 2524928
 servers.hostname.memory.MemFree 35194496
 servers.hostname.memory.MemTotal 49554212
+servers.hostname.memory.Shmem 276
 servers.hostname.memory.SwapCached 0
 servers.hostname.memory.SwapFree 262143996
 servers.hostname.memory.SwapTotal 262143996

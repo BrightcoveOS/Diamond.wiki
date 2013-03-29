@@ -20,13 +20,14 @@ Example config file RedisCollector.conf
 enabled=True
 host=redis.example.com
 port=16379
+auth=PASSWORD
 ```
 
 or for multi-instance mode:
 
 ```
 enabled=True
-instances = nick1@host1:port1, nick2@host2:port2, ...
+instances = nick1@host1:port1, nick2@host2:port2/PASSWORD, ...
 ```
 
 Note: when using the host/port config mode, the port number is used in
@@ -37,6 +38,7 @@ If not specified the port will be used.
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>auth</td><td>None</td><td>Password?</td><td>NoneType</td></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>databases</td><td>16</td><td>how many database instances to collect</td><td>int</td></tr>
 <tr><td>db</td><td>0</td><td></td><td>int</td></tr>

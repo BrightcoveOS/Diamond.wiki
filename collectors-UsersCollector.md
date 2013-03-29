@@ -6,6 +6,8 @@ Collects the number of users logged in and shells per user
 #### Dependencies
 
  * [pyutmp](http://software.clapper.org/pyutmp/)
+or
+ * [utmp] (python-utmp on Debian and derivatives)
 
 #### Options - [Generic Options](Configuration)
 
@@ -18,8 +20,6 @@ Collects the number of users logged in and shells per user
 #### Example Output
 
 ```
-servers.hostname.users.kormoc 2
-servers.hostname.users.root 3
-servers.hostname.users.total 5
+__EXAMPLESHERE__
 ```
 

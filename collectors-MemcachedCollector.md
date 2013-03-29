@@ -3,6 +3,8 @@ MemcachedCollector
 
 Collect memcached stats
 
+
+
 #### Dependencies
 
  * subprocess
@@ -16,6 +18,11 @@ MemcachedCollector.conf
     hosts = localhost:11211, app-1@localhost:11212, app-2@localhost:11213, etc
 ```
 
+TO use a unix socket, set a host string like this
+
+```
+    hosts = /path/to/blah.sock, app-1@/path/to/bleh.sock,
+```
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
@@ -29,11 +36,10 @@ MemcachedCollector.conf
 #### Example Output
 
 ```
-servers.hostname.memcached.localhost.accepting_conns 1.0
 servers.hostname.memcached.localhost.auth_cmds 0.0
 servers.hostname.memcached.localhost.auth_errors 0.0
 servers.hostname.memcached.localhost.bytes 0.0
-servers.hostname.memcached.localhost.bytes_read 7.0
+servers.hostname.memcached.localhost.bytes_read 0
 servers.hostname.memcached.localhost.bytes_written 0.0
 servers.hostname.memcached.localhost.cas_badval 0.0
 servers.hostname.memcached.localhost.cas_hits 0.0
@@ -68,10 +74,10 @@ servers.hostname.memcached.localhost.reserved_fds 20.0
 servers.hostname.memcached.localhost.rusage_system 0.195071
 servers.hostname.memcached.localhost.rusage_user 0.231516
 servers.hostname.memcached.localhost.threads 4.0
-servers.hostname.memcached.localhost.total_connections 11.0
+servers.hostname.memcached.localhost.total_connections 0
 servers.hostname.memcached.localhost.total_items 0.0
 servers.hostname.memcached.localhost.touch_hits 0.0
 servers.hostname.memcached.localhost.touch_misses 0.0
-servers.hostname.memcached.localhost.uptime 25763.0
+servers.hostname.memcached.localhost.uptime 0
 ```
 

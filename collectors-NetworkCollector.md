@@ -14,7 +14,7 @@ using /proc/net/dev.
 <tr><td>byte_unit</td><td>bit, byte,</td><td>Default numeric output(s)</td><td>list</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>greedy</td><td>true</td><td>Greedy match interfaces</td><td>str</td></tr>
-<tr><td>interfaces</td><td>eth, bond, em,</td><td>List of interface types to collect</td><td>list</td></tr>
+<tr><td>interfaces</td><td>eth, bond, em, p1p,</td><td>List of interface types to collect</td><td>list</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 </table>
 

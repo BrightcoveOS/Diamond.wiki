@@ -14,5 +14,6 @@
  - [TSDBHandler](handler-TSDBHandler)
  - [TestGraphiteHandler](handler-TestGraphiteHandler)
  - [TestRiemannHandler](handler-TestRiemannHandler)
+ - [TestStatsdHandler](handler-TestStatsdHandler)
  - [rmqHandler](handler-rmqHandler)
  - [zmqHandler](handler-zmqHandler)

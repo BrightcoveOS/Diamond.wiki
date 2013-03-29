@@ -7,9 +7,8 @@ get realtime cumulative stats.
 
 #### Dependencies
 
- * json
  * socket
- * StringIO
+ * json (or simeplejson)
  * [postfix-stats](https://github.com/disqus/postfix-stats)
 
 #### Options - [Generic Options](Configuration)
@@ -18,6 +17,7 @@ get realtime cumulative stats.
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>host</td><td>localhost</td><td>Hostname to coonect to</td><td>str</td></tr>
+<tr><td>include_clients</td><td>True</td><td>Include client connection stats</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 <tr><td>port</td><td>7777</td><td>Port to connect to</td><td>int</td></tr>
 </table>
