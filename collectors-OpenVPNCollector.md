@@ -51,6 +51,7 @@ servers.hostname.openvpn.status.clients.b_example_org.bytes_rx 25067295.0
 servers.hostname.openvpn.status.clients.b_example_org.bytes_tx 10497532.0
 servers.hostname.openvpn.status.clients.c_example_org.bytes_rx 21842093.0
 servers.hostname.openvpn.status.clients.c_example_org.bytes_tx 20185134.0
+servers.hostname.openvpn.status.clients.connected 5
 servers.hostname.openvpn.status.clients.d_example_org.bytes_rx 4559242.0
 servers.hostname.openvpn.status.clients.d_example_org.bytes_tx 11133831.0
 servers.hostname.openvpn.status.clients.e_example_org.bytes_rx 13090090.0
