@@ -64,3 +64,6 @@ class.  For example, a collector called
 servers.hostname.example.my.example.metric 42
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

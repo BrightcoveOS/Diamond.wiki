@@ -36,3 +36,6 @@ servers.hostname.example.2 24
 servers.hostname.example.3 12.1212
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

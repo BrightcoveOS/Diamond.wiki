@@ -29,3 +29,6 @@ servers.hostname.resqueweb.workers.current 9
 servers.hostname.resqueweb.working.current 2
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

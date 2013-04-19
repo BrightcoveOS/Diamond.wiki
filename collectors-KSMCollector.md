@@ -35,3 +35,6 @@ servers.hostname.ksm.run 1.0
 servers.hostname.ksm.sleep_millisecs 20.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

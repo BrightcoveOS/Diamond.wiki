@@ -25,3 +25,6 @@ servers.hostname.loadavg.processes_running 1
 servers.hostname.loadavg.processes_total 235
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

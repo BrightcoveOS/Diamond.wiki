@@ -222,3 +222,6 @@ servers.hostname.hadoop.rpc.metrics.doorstop_local.8020.versionRequest_avg_time 
 servers.hostname.hadoop.rpc.metrics.doorstop_local.8020.versionRequest_num_ops 1.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

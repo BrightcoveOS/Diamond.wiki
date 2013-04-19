@@ -80,3 +80,6 @@ servers.hostname.nfsd.v4.ops.write 76562.0
 servers.hostname.nfsd.v4.unknown 2.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

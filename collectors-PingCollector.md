@@ -35,3 +35,6 @@ We extract out the key after target_ and use it in the graphite node we push.
 servers.hostname.ping.localhost 11
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

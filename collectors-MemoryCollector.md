@@ -35,3 +35,6 @@ servers.hostname.memory.VmallocTotal 34359738367
 servers.hostname.memory.VmallocUsed 445452
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

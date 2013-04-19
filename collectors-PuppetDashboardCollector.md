@@ -28,3 +28,6 @@ servers.hostname.puppetdashboard.unreported 0
 servers.hostname.puppetdashboard.unresponsive 3
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

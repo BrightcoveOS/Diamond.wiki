@@ -47,3 +47,6 @@ servers.hostname.ups.ups.timer.start 0.0
 servers.hostname.ups.ups.vendorid.vendorid 764.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

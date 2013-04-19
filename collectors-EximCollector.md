@@ -24,3 +24,6 @@ Shells out to get the exim queue length
 servers.hostname.exim.queuesize 33.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

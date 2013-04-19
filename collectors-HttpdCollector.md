@@ -35,3 +35,6 @@ servers.hostname.httpd.nickname2.ReqPerSec 0
 servers.hostname.httpd.nickname2.TotalAccesses 8314
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

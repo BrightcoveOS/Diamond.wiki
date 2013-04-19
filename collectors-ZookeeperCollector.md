@@ -37,3 +37,6 @@ TO use a unix socket, set a host string like this
 __EXAMPLESHERE__
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

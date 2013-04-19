@@ -76,3 +76,6 @@ servers.hostname.redis.6379.pubsub.patterns 0
 servers.hostname.redis.6379.slaves.connected 2
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

@@ -48,3 +48,6 @@ servers.hostname.nginx.conn_handled 396396
 servers.hostname.nginx.req_handled 396396
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

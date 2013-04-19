@@ -60,3 +60,6 @@ servers.hostname.ipmi.sensors.System.Temp 32.0
 servers.hostname.ipmi.sensors.VBAT 3.24
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

@@ -27,3 +27,6 @@ balancing, firewall, proxy and VPN functions.
 __EXAMPLESHERE__
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

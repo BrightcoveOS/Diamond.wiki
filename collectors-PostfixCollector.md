@@ -30,3 +30,6 @@ servers.hostname.postfix.send.resp_codes.2_0_0 5
 servers.hostname.postfix.send.status.sent 4
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

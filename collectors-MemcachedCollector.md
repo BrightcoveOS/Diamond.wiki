@@ -81,3 +81,6 @@ servers.hostname.memcached.localhost.touch_misses 0.0
 servers.hostname.memcached.localhost.uptime 0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

@@ -33,3 +33,6 @@ both of these should come installed with swift
 __EXAMPLESHERE__
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

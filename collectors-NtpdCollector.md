@@ -34,3 +34,6 @@ servers.hostname.ntpd.stratum 2
 servers.hostname.ntpd.when 39
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

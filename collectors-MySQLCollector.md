@@ -341,3 +341,6 @@ servers.hostname.mysql.Uptime 290.0
 servers.hostname.mysql.Uptime_since_flush_status 291.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

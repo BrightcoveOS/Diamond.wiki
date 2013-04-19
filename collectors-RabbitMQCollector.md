@@ -30,3 +30,6 @@ servers.hostname.rabbitmq.queues.test_queue.key 2
 servers.hostname.rabbitmq.queues.test_queue.more_keys.nested_key 1
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

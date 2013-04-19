@@ -46,3 +46,6 @@ servers.hostname.dropwizard.jvm.thread_states.timed_waiting 0.518518518519
 servers.hostname.dropwizard.jvm.thread_states.waiting 0.222222222222
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

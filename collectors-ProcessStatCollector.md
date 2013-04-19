@@ -26,3 +26,6 @@ servers.hostname.proc.procs_blocked 0
 servers.hostname.proc.procs_running 1
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

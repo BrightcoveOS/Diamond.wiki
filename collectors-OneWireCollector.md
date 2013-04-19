@@ -34,3 +34,6 @@ servers.hostname.owfs.28_2F702A010000.p11 999
 servers.hostname.owfs.28_A76569020000.t 22.4375
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

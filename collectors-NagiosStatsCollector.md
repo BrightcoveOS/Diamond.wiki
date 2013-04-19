@@ -51,3 +51,6 @@ servers.hostname.nagiosstats.NUMSVCUNKN 0
 servers.hostname.nagiosstats.NUMSVCWARN 3
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

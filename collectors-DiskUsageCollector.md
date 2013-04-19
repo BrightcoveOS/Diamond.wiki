@@ -77,3 +77,6 @@ servers.hostname.iostat.sdb.writes_milliseconds 337.0
 servers.hostname.iostat.sdb.writes_per_second 805.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

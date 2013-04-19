@@ -59,3 +59,6 @@ servers.hostname.openvpn.status.clients.e_example_org.bytes_tx 13401853.0
 servers.hostname.openvpn.status.global.max_bcast-mcast_queue_length 14.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

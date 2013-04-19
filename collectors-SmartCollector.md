@@ -41,3 +41,6 @@ servers.hostname.smart.sda.Temperature_Celsius 28
 servers.hostname.smart.sda.UDMA_CRC_Error_Count 0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

@@ -34,3 +34,6 @@ servers.hostname.apcupsd.localhost.TIMELEFT 73.9
 servers.hostname.apcupsd.localhost.TONBATT 0.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

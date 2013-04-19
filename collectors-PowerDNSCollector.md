@@ -46,3 +46,6 @@ servers.hostname.powerdns.udp6-answers 21.0
 servers.hostname.powerdns.udp6-queries 22.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

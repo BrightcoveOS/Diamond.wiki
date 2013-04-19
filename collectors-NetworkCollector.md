@@ -31,3 +31,6 @@ servers.hostname.network.eth1.rx_megabyte (0.0, 2)
 servers.hostname.network.eth1.tx_megabyte (0.0, 2)
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

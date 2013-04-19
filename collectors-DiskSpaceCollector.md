@@ -39,3 +39,6 @@ servers.hostname.diskspace.root.inodes_free 91229495
 servers.hostname.diskspace.root.inodes_used 348873
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

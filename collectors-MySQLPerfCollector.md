@@ -30,3 +30,6 @@ For now only monitors replication load
 __EXAMPLESHERE__
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

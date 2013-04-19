@@ -39,3 +39,6 @@ servers.hostname.swiftrecon.object.object_replication_time 2409.80606843
 servers.hostname.swiftrecon.object.object_updater_sweep 0.767723798752
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

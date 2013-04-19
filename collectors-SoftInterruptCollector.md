@@ -32,3 +32,6 @@ servers.hostname.softirq.9 1489
 servers.hostname.softirq.total 4971
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

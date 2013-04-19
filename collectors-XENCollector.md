@@ -26,3 +26,6 @@ servers.hostname.xen.MemFree 23686.0
 servers.hostname.xen.TotalCores 8.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

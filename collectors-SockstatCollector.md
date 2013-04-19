@@ -28,3 +28,6 @@ servers.hostname.sockets.udp_mem 0
 servers.hostname.sockets.used 118
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

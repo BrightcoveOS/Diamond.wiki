@@ -48,3 +48,6 @@ servers.hostname.elasticsearch.process.mem.virtual 7109668864
 servers.hostname.elasticsearch.thread_pool.generic.threads 1
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

@@ -165,3 +165,6 @@ servers.hostname.bind.zonestat.XfrFail 0.0
 servers.hostname.bind.zonestat.XfrSuccess 0.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

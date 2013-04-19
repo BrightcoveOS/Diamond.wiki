@@ -27,3 +27,6 @@ servers.hostname.mongo.db_keys.db_nested_key 1
 servers.hostname.mongo.dbkey 2
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

@@ -72,3 +72,6 @@ servers.hostname.squid.3128.unlink.requests 0
 servers.hostname.squid.3128.wall_time 10
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

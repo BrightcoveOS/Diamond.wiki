@@ -40,3 +40,6 @@ servers.hostname.monit.sshd.cpu.percent 0.0
 servers.hostname.monit.sshd.memory.kilobyte_usage 2588
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

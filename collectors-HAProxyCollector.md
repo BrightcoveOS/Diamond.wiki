@@ -582,3 +582,6 @@ servers.hostname.haproxy.trans-service.trans2.wredis 0.0
 servers.hostname.haproxy.trans-service.trans2.wretr 0.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

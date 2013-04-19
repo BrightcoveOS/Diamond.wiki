@@ -13,7 +13,6 @@ The CPUCollector collects CPU utilization metric using /proc/stat.
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>True</td><td>Enable collecting these metrics</td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
-<tr><td>percore</td><td>True</td><td>Enable collecting each cpu's metrics</td><td>bool</td></tr>
 </table>
 
 #### Example Output
@@ -25,3 +24,7 @@ servers.hostname.cpu.total.nice 0.0
 servers.hostname.cpu.total.system 0.2
 servers.hostname.cpu.total.user 0.4
 ```
+
+### This file was generated from the python source
+### Please edit the source to make changes
+

@@ -54,3 +54,6 @@ servers.hostname.interrupts.PCI-MSI_eth1.CPU19 10386.0
 servers.hostname.interrupts.PCI-MSI_eth1.total 10386.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

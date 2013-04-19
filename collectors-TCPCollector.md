@@ -281,3 +281,6 @@ servers.hostname.tcp.TWKilled 0.0
 servers.hostname.tcp.TWRecycled 0.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

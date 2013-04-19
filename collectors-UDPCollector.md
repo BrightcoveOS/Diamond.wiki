@@ -25,3 +25,6 @@ servers.hostname.udp.NoPorts 449.0
 servers.hostname.udp.OutDatagrams 352353358.0
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

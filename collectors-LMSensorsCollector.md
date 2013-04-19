@@ -30,3 +30,6 @@ against: sensors version 3.1.2 with libsensors version 3.1.2
 __EXAMPLESHERE__
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+

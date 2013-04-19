@@ -82,3 +82,6 @@ servers.hostname.beanstalkd.tubes.default.total-jobs 10
 servers.hostname.beanstalkd.uptime 182954
 ```
 
+### This file was generated from the python source
+### Please edit the source to make changes
+
