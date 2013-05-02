@@ -27,6 +27,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [KSMCollector](collectors-KSMCollector)
  - [KVMCollector](collectors-KVMCollector)
  - [LMSensorsCollector](collectors-LMSensorsCollector)
+ - [LibvirtKVMCollector](collectors-LibvirtKVMCollector)
  - [LoadAverageCollector](collectors-LoadAverageCollector) <sup>♦</sup>
  - [MemcachedCollector](collectors-MemcachedCollector)
  - [MemoryCgroupCollector](collectors-MemoryCgroupCollector)
@@ -36,6 +37,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [MySQLCollector](collectors-MySQLCollector)
  - [MySQLPerfCollector](collectors-MySQLPerfCollector)
  - [NagiosStatsCollector](collectors-NagiosStatsCollector)
+ - [NetAppCollector](collectors-NetAppCollector) <sup>♦</sup>
  - [NetscalerSNMPCollector](collectors-NetscalerSNMPCollector)
  - [NetworkCollector](collectors-NetworkCollector)
  - [NfsdCollector](collectors-NfsdCollector)
@@ -73,6 +75,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [UnboundCollector](collectors-UnboundCollector)
  - [UserScriptsCollector](collectors-UserScriptsCollector)
  - [UsersCollector](collectors-UsersCollector)
+ - [VMSFSCollector](collectors-VMSFSCollector)
  - [VMStatCollector](collectors-VMStatCollector) <sup>♦</sup>
  - [VarnishCollector](collectors-VarnishCollector)
  - [XENCollector](collectors-XENCollector)

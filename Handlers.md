@@ -6,6 +6,7 @@
  - [GraphitePickleHandler](handler-GraphitePickleHandler)
  - [HttpPostHandler](handler-HttpPostHandler)
  - [LibratoHandler](handler-LibratoHandler)
+ - [MQTTHandler](handler-MQTTHandler)
  - [MultiGraphiteHandler](handler-MultiGraphiteHandler)
  - [NullHandler](handler-NullHandler)
  - [RiemannHandler](handler-RiemannHandler)
