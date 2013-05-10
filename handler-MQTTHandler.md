@@ -46,7 +46,8 @@ or
 
 ### To Graphite
 
-You may be interested in [mqtt2graphite](https://github.com/jpmens/mqtt2graphite)
+You may be interested in
+[mqtt2graphite](https://github.com/jpmens/mqtt2graphite)
 which subscribes to an MQTT broker and sends metrics off to Graphite.
 
 ### Notes

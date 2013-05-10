@@ -34,6 +34,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [MemoryCollector](collectors-MemoryCollector) <sup>♦</sup>
  - [MongoDBCollector](collectors-MongoDBCollector)
  - [MonitCollector](collectors-MonitCollector)
+ - [MountStatsCollector](collectors-MountStatsCollector) <sup>♦</sup>
  - [MySQLCollector](collectors-MySQLCollector)
  - [MySQLPerfCollector](collectors-MySQLPerfCollector)
  - [NagiosStatsCollector](collectors-NagiosStatsCollector)
@@ -67,6 +68,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector) <sup>♦</sup>
  - [SoftInterruptCollector](collectors-SoftInterruptCollector)
+ - [SqsCollector](collectors-SqsCollector)
  - [SquidCollector](collectors-SquidCollector)
  - [StatsCollector](collectors-StatsCollector)
  - [TCPCollector](collectors-TCPCollector)
