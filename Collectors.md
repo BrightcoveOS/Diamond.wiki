@@ -37,6 +37,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [MountStatsCollector](collectors-MountStatsCollector) <sup>♦</sup>
  - [MySQLCollector](collectors-MySQLCollector)
  - [MySQLPerfCollector](collectors-MySQLPerfCollector)
+ - [NagiosPerfdataCollector](collectors-NagiosPerfdataCollector) <sup>♦</sup>
  - [NagiosStatsCollector](collectors-NagiosStatsCollector)
  - [NetAppCollector](collectors-NetAppCollector) <sup>♦</sup>
  - [NetscalerSNMPCollector](collectors-NetscalerSNMPCollector)
