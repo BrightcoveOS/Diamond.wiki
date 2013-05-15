@@ -31,8 +31,8 @@ diamond -f -r path/to/ExampleCollector.py -c conf/diamond.conf.example
 
 running diamond in the foreground (-f) while logging to stdout (-l) is a good way to quickly see if a custom collector is unable to load.
 
-...
+```
 diamond -f -l
-...
+```
 
 For detailed description and example please take a look at the example collector in the Collectors Directory.
