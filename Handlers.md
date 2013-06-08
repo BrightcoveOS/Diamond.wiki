@@ -4,6 +4,7 @@
  - [GmetricHandler](handler-GmetricHandler)
  - [GraphiteHandler](handler-GraphiteHandler)
  - [GraphitePickleHandler](handler-GraphitePickleHandler)
+ - [HostedGraphiteHandler](handler-HostedGraphiteHandler)
  - [HttpPostHandler](handler-HttpPostHandler)
  - [LibratoHandler](handler-LibratoHandler)
  - [MQTTHandler](handler-MQTTHandler)

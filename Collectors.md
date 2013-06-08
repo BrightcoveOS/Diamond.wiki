@@ -78,6 +78,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [UnboundCollector](collectors-UnboundCollector)
  - [UserScriptsCollector](collectors-UserScriptsCollector)
  - [UsersCollector](collectors-UsersCollector)
+ - [VMSDomsCollector](collectors-VMSDomsCollector)
  - [VMSFSCollector](collectors-VMSFSCollector)
  - [VMStatCollector](collectors-VMStatCollector) <sup>♦</sup>
  - [VarnishCollector](collectors-VarnishCollector)
