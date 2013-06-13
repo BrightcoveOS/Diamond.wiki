@@ -9,6 +9,7 @@
  - [LibratoHandler](handler-LibratoHandler)
  - [MQTTHandler](handler-MQTTHandler)
  - [MultiGraphiteHandler](handler-MultiGraphiteHandler)
+ - [MultiGraphitePickleHandler](handler-MultiGraphitePickleHandler)
  - [NullHandler](handler-NullHandler)
  - [RiemannHandler](handler-RiemannHandler)
  - [SentryHandler](handler-SentryHandler)
