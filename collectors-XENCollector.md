@@ -17,13 +17,7 @@ The XENCollector grabs usage/allocation metrics using libvirt
 #### Example Output
 
 ```
-servers.hostname.xen.AllocatedCores 8.0
-servers.hostname.xen.DiskFree 297968580.0
-servers.hostname.xen.FreeCores 0.0
-servers.hostname.xen.InstalledMem 48262.0
-servers.hostname.xen.MemAllocated 24576.0
-servers.hostname.xen.MemFree 23686.0
-servers.hostname.xen.TotalCores 8.0
+__EXAMPLESHERE__
 ```
 
 ### This file was generated from the python source

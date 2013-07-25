@@ -14,7 +14,7 @@ It's OK.
 
 Enable this handler
 
- * handlers = diamond.handler.stats_d.StatsdHandler
+ * handers = diamond.handler.stats_d.StatsdHandler
 
 
 #### Notes

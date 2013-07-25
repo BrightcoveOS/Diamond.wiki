@@ -21,14 +21,14 @@ values are ignored.
 <tr><td>network_timeout</td><td>None</td><td>Timeout for mongodb connection (in seconds). There is no timeout by default.</td><td>NoneType</td></tr>
 <tr><td>passwd</td><td>None</td><td>Password for authenticated login (optional)</td><td>NoneType</td></tr>
 <tr><td>simple</td><td>False</td><td>Only collect the same metrics as mongostat.</td><td>str</td></tr>
+<tr><td>translate_collections</td><td>False</td><td>Translate dot (.) to underscores (_) in collection names.</td><td>str</td></tr>
 <tr><td>user</td><td>None</td><td>Username for authenticated login (optional)</td><td>NoneType</td></tr>
 </table>
 
 #### Example Output
 
 ```
-servers.hostname.mongo.db_keys.db_nested_key 1
-servers.hostname.mongo.dbkey 2
+__EXAMPLESHERE__
 ```
 
 ### This file was generated from the python source

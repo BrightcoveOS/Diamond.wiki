@@ -6,6 +6,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [BeanstalkdCollector](collectors-BeanstalkdCollector)
  - [BindCollector](collectors-BindCollector)
  - [CPUCollector](collectors-CPUCollector) <sup>♦</sup>
+ - [CelerymonCollector](collectors-CelerymonCollector)
  - [CephCollector](collectors-CephCollector)
  - [ConnTrackCollector](collectors-ConnTrackCollector)
  - [CpuAcctCgroupCollector](collectors-CpuAcctCgroupCollector)
@@ -13,6 +14,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
  - [DropwizardCollector](collectors-DropwizardCollector)
  - [ElasticSearchCollector](collectors-ElasticSearchCollector)
+ - [EntropyStatCollector](collectors-EntropyStatCollector) <sup>♦</sup>
  - [ExampleCollector](collectors-ExampleCollector)
  - [EximCollector](collectors-EximCollector)
  - [FilestatCollector](collectors-FilestatCollector)
@@ -26,6 +28,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [JbossApiCollector](collectors-JbossApiCollector)
  - [KSMCollector](collectors-KSMCollector)
  - [KVMCollector](collectors-KVMCollector)
+ - [KafkaCollector](collectors-KafkaCollector)
  - [LMSensorsCollector](collectors-LMSensorsCollector)
  - [LibvirtKVMCollector](collectors-LibvirtKVMCollector)
  - [LoadAverageCollector](collectors-LoadAverageCollector) <sup>♦</sup>
@@ -49,6 +52,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [OpenVPNCollector](collectors-OpenVPNCollector)
  - [OpenstackSwiftCollector](collectors-OpenstackSwiftCollector)
  - [OpenstackSwiftReconCollector](collectors-OpenstackSwiftReconCollector)
+ - [PassengerCollector](collectors-PassengerCollector)
  - [PingCollector](collectors-PingCollector)
  - [PostfixCollector](collectors-PostfixCollector)
  - [PostgresqlCollector](collectors-PostgresqlCollector)
