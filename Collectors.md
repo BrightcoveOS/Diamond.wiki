@@ -25,6 +25,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [IPMISensorCollector](collectors-IPMISensorCollector)
  - [IPVSCollector](collectors-IPVSCollector)
  - [InterruptCollector](collectors-InterruptCollector)
+ - [JCollectdCollector](collectors-JCollectdCollector) <sup>♦</sup>
  - [JbossApiCollector](collectors-JbossApiCollector)
  - [KSMCollector](collectors-KSMCollector)
  - [KVMCollector](collectors-KVMCollector)
@@ -68,6 +69,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [S3BucketCollector](collectors-S3BucketCollector) <sup>♦</sup>
  - [SNMPCollector](collectors-SNMPCollector)
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
+ - [SNMPRawCollector](collectors-SNMPRawCollector)
  - [ServerTechPDUCollector](collectors-ServerTechPDUCollector)
  - [SlabInfoCollector](collectors-SlabInfoCollector)
  - [SmartCollector](collectors-SmartCollector)
