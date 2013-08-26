@@ -2,3 +2,14 @@ rmqHandler
 ====
 
 Output the collected values to RabitMQ pub/sub channel
+#### Options - [Generic Options](Configuration)
+
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
+<tr><td>rmq_exchange</td><td>diamond</td><td></td><td>str</td></tr>
+<tr><td>server</td><td>127.0.0.1</td><td></td><td>str</td></tr>
+</table>
+
+### This file was generated from the python source
+### Please edit the source to make changes
+

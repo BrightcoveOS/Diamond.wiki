@@ -1,3 +1,0 @@
-TestStatsdHandler
-====
-None

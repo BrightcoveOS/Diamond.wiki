@@ -1,3 +1,0 @@
-TestGraphiteHandler
-====
-None

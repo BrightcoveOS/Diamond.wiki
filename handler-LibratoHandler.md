@@ -30,3 +30,17 @@ Enable this handler
        include_filters = "^sockets\.",
                                      ^ note trailing comma to indicate a list
 
+#### Options - [Generic Options](Configuration)
+
+<table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>apikey</td><td></td><td></td><td>str</td></tr>
+<tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
+<tr><td>include_filters</td><td>^.*,</td><td></td><td>list</td></tr>
+<tr><td>queue_max_interval</td><td>60</td><td></td><td>int</td></tr>
+<tr><td>queue_max_size</td><td>300</td><td></td><td>int</td></tr>
+<tr><td>user</td><td></td><td></td><td>str</td></tr>
+</table>
+
+### This file was generated from the python source
+### Please edit the source to make changes
+
