@@ -25,7 +25,10 @@ Collects data from RabbitMQ through the admin interface
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.rabbitmq.key 4
+servers.hostname.rabbitmq.more_keys.nested_key 3
+servers.hostname.rabbitmq.queues.test_queue.key 2
+servers.hostname.rabbitmq.queues.test_queue.more_keys.nested_key 1
 ```
 
 ### This file was generated from the python source
