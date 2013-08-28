@@ -51,7 +51,7 @@ restart diamond.
 
 #### Dependencies
 
- * pysnmp
+ * pysmnp
 
 #### Options - [Generic Options](Configuration)
 

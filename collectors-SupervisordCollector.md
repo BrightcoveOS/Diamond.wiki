@@ -1,9 +1,11 @@
 SupervisordCollector
 =====
 
-Custom collector for supervisord process control system (github.com/Supervisor/supervisor)
+Custom collector for supervisord process control system
+(github.com/Supervisor/supervisor)
 
-Supervisor runs an XML-RPC server, which this collector uses to gather a few basic stats on each registered process.
+Supervisor runs an XML-RPC server, which this collector uses to gather a few
+basic stats on each registered process.
 
 #### Dependencies
 
@@ -13,7 +15,11 @@ Supervisor runs an XML-RPC server, which this collector uses to gather a few bas
 
 #### Usage
 
-Configure supervisor's XML-RPC server (either over HTTP or Unix socket). See supervisord.org/configuration.html for details. In the collector configuration file, you may specify the protocol and path configuration; below are the defaults. 
+Configure supervisor's XML-RPC server (either over HTTP or Unix socket). See
+supervisord.org/configuration.html for details. In the collector configuration
+file, you may specify the protocol and path configuration; below are the
+defaults.
+
 <pre>
 xmlrpc_server_protocol = unix
 xmlrpc_server_path = /var/run/supervisor.sock
@@ -25,8 +31,8 @@ xmlrpc_server_path = /var/run/supervisor.sock
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
-<tr><td>xmlrpc_server_path</td><td>/var/run/supervisor.sock</td><td>XML-RPC server path. Default: /var/run/supervisor.sock</td><td>str</td></tr>
-<tr><td>xmlrpc_server_protocol</td><td>unix</td><td>XML-RPC server protocol. Options: unix (default), http</td><td>str</td></tr>
+<tr><td>xmlrpc_server_path</td><td>/var/run/supervisor.sock</td><td>XML-RPC server path.</td><td>str</td></tr>
+<tr><td>xmlrpc_server_protocol</td><td>unix</td><td>XML-RPC server protocol. Options: unix, http</td><td>str</td></tr>
 </table>
 
 #### Example Output

@@ -11,6 +11,7 @@
  - [MultiGraphiteHandler](handler-MultiGraphiteHandler)
  - [MultiGraphitePickleHandler](handler-MultiGraphitePickleHandler)
  - [NullHandler](handler-NullHandler)
+ - [RRDHandler](handler-RRDHandler)
  - [RiemannHandler](handler-RiemannHandler)
  - [SentryHandler](handler-SentryHandler)
  - [StatsdHandler](handler-StatsdHandler)
