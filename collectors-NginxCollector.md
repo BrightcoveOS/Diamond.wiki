@@ -18,7 +18,6 @@ following content:
       server_name localhost;
       location /nginx_status {
           stub_status on;
-          access_log /data/server/shared/log/access.log;
           allow 127.0.0.1;
           deny all;
       }
