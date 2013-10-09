@@ -17,7 +17,6 @@ no metrics are collected.
 #### Dependencies
 
  * [subprocess](http://docs.python.org/library/subprocess.html)
- * [kitchen](http://packages.python.org/kitchen/index.html)
 
 #### Options - [Generic Options](Configuration)
 

@@ -41,7 +41,7 @@ Return a float representing the process CPU utilization as a percentage.
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
-<tr><td>cpu_interval</td><td>0.1</td><td>The time interval used to calculate cpu percentage<br>
+<tr><td>cpu_interval</td><td>0.0</td><td>The time interval used to calculate cpu percentage<br>
 * When interval is > 0.0 compares process times to system CPU times elapsed<br>
 before and after the interval (blocking).<br>
 * When interval is 0.0 compares process times to system CPU times<br>
