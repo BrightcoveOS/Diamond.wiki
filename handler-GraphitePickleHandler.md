@@ -25,6 +25,8 @@ use it.
 <tr><td>batch</td><td>1</td><td>How many to store before sending to the graphite server</td><td>int</td></tr>
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>host</td><td>localhost</td><td>Hostname</td><td>str</td></tr>
+<tr><td>keepalive</td><td>0</td><td>Enable keepalives for tcp streams</td><td>int</td></tr>
+<tr><td>keepaliveinterval</td><td>10</td><td>How frequently to send keepalives</td><td>int</td></tr>
 <tr><td>max_backlog_multiplier</td><td>5</td><td>how many batches to store before trimming</td><td>int</td></tr>
 <tr><td>port</td><td>2003</td><td>Port</td><td>int</td></tr>
 <tr><td>proto</td><td>tcp</td><td>udp or tcp</td><td>str</td></tr>

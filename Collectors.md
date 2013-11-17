@@ -10,6 +10,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [CephCollector](collectors-CephCollector)
  - [ConnTrackCollector](collectors-ConnTrackCollector)
  - [CpuAcctCgroupCollector](collectors-CpuAcctCgroupCollector)
+ - [DRBDCollector](collectors-DRBDCollector)
  - [DiskSpaceCollector](collectors-DiskSpaceCollector) <sup>♦</sup>
  - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
  - [DropwizardCollector](collectors-DropwizardCollector)
