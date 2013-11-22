@@ -35,7 +35,6 @@ For testing collectors, create a directory (example below for /tmp/diamond) cont
     handlers = diamond.handler.archive.ArchiveHandler
     collectors_path = /tmp/diamond
     collectors_config_path = /tmp/diamond
-    \[\[ArchiveHandler\]\]
     log_file = /dev/stdout
 
 and then run diamond in foreground mode:
