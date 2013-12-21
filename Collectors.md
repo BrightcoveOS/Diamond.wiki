@@ -18,6 +18,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [EntropyStatCollector](collectors-EntropyStatCollector) <sup>♦</sup>
  - [ExampleCollector](collectors-ExampleCollector)
  - [EximCollector](collectors-EximCollector)
+ - [FilesCollector](collectors-FilesCollector)
  - [FilestatCollector](collectors-FilestatCollector)
  - [GridEngineCollector](collectors-GridEngineCollector)
  - [HAProxyCollector](collectors-HAProxyCollector)
@@ -93,5 +94,6 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [VMSFSCollector](collectors-VMSFSCollector)
  - [VMStatCollector](collectors-VMStatCollector) <sup>♦</sup>
  - [VarnishCollector](collectors-VarnishCollector)
+ - [WebsiteMonitorCollector](collectors-WebsiteMonitorCollector)
  - [XENCollector](collectors-XENCollector)
  - [ZookeeperCollector](collectors-ZookeeperCollector)

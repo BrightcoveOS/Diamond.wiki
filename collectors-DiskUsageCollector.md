@@ -20,6 +20,7 @@ before graphite will generate the metrics.
 <tr><td>enabled</td><td>True</td><td>Enable collecting these metrics</td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 <tr><td>sector_size</td><td>512</td><td>The size to use to calculate sector usage</td><td>int</td></tr>
+<tr><td>send_zero</td><td>False</td><td>Send io data even when there is no io</td><td>str</td></tr>
 </table>
 
 #### Example Output

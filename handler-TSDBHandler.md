@@ -37,9 +37,11 @@ yourself.
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
+<tr><td>format</td><td>{Collector}.{Metric} {timestamp} {value} hostname={host}{tags}</td><td></td><td>str</td></tr>
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>host</td><td></td><td></td><td>str</td></tr>
 <tr><td>port</td><td>1234</td><td></td><td>int</td></tr>
+<tr><td>tags</td><td></td><td></td><td>str</td></tr>
 <tr><td>timeout</td><td>5</td><td></td><td>int</td></tr>
 </table>
 

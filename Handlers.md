@@ -17,5 +17,6 @@
  - [StatsdHandler](handler-StatsdHandler)
  - [StatsiteHandler](handler-StatsiteHandler)
  - [TSDBHandler](handler-TSDBHandler)
+ - [cloudwatchHandler](handler-cloudwatchHandler)
  - [rmqHandler](handler-rmqHandler)
  - [zmqHandler](handler-zmqHandler)

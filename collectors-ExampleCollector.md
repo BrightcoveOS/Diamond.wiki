@@ -30,7 +30,9 @@ form, they need to implement a single method called "collect".
             # Publish Metric
             self.publish(metric_name, metric_value)
 
-For testing collectors, create a directory (example below for /tmp/diamond) containing your new collector(s), their .conf files, and a copy of diamond.conf with the following options in diamond.conf:
+For testing collectors, create a directory (example below for /tmp/diamond)
+containing your new collector(s), their .conf files, and a copy of diamond.conf
+with the following options in diamond.conf:
 
     handlers = diamond.handler.archive.ArchiveHandler
     collectors_path = /tmp/diamond

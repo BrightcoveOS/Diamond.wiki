@@ -1,4 +1,4 @@
-HostedGraphiteHandler(Tung)
+HostedGraphiteHandler
 ====
 
 [Hosted Graphite](https://www.hostedgraphite.com/) is the powerful open-source
