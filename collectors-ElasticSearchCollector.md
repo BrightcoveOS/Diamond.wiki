@@ -13,6 +13,7 @@ Collect the elasticsearch stats for the local node
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>host</td><td>127.0.0.1</td><td></td><td>str</td></tr>
+<tr><td>logstash_mode</td><td>False</td><td>If 'indices' stats are gathered, remove the YYYY.MM.DD suffix from the index name (e.g. logstash-adm-syslog-2014.01.03) and use that as a bucket for all 'day' index stats.</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 <tr><td>port</td><td>9200</td><td></td><td>int</td></tr>
 <tr><td>stats</td><td>jvm, thread_pool, indices,</td><td>Available stats: <br>

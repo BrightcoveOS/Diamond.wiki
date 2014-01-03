@@ -10,7 +10,7 @@ Specify them as a list of hosts divided by comma.
 <tr><td>batch</td><td>1</td><td>How many to store before sending to the graphite server</td><td>int</td></tr>
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>host</td><td>localhost,</td><td>Hostname, Hostname, Hostname</td><td>list</td></tr>
-<tr><td>max_backlog_multiplier</td><td>5</td><td>how many batches to store beforetrimming</td><td>int</td></tr>
+<tr><td>max_backlog_multiplier</td><td>5</td><td>how many batches to store before trimming</td><td>int</td></tr>
 <tr><td>port</td><td>2003</td><td>Port</td><td>int</td></tr>
 <tr><td>proto</td><td>tcp</td><td>udp or tcp</td><td>str</td></tr>
 <tr><td>timeout</td><td>15</td><td></td><td>int</td></tr>
