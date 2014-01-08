@@ -76,6 +76,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
  - [SNMPRawCollector](collectors-SNMPRawCollector)
  - [ServerTechPDUCollector](collectors-ServerTechPDUCollector)
+ - [SidekiqWebCollector](collectors-SidekiqWebCollector)
  - [SlabInfoCollector](collectors-SlabInfoCollector)
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector) <sup>♦</sup>
