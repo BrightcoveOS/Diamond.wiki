@@ -5,6 +5,7 @@ it features an API for implementing custom collectors for gathering metrics from
 ====
 
 ## [Installation and requirements](wiki/Installation)
+## [FAQ](wiki/FAQ)
 ## [Usage](wiki/Usage)
 ## [Configuration](wiki/Configuration)
 
