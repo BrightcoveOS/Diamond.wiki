@@ -55,6 +55,7 @@ store only a fraction of the samples.
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>host</td><td></td><td></td><td>str</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 <tr><td>tcpport</td><td>1234</td><td></td><td>int</td></tr>
 <tr><td>timeout</td><td>5</td><td></td><td>int</td></tr>
 <tr><td>udpport</td><td>1234</td><td></td><td>int</td></tr>

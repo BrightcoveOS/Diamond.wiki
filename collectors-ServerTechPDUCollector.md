@@ -6,6 +6,7 @@ SNMPCollector for Server Tech PDUs
 Server Tech is a manufacturer of PDUs
 http://www.servertech.com/
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

@@ -7,6 +7,7 @@ Collect stats via MX4J from Kafka
 
  * urllib2
  * xml.etree
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

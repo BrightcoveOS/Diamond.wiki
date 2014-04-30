@@ -13,6 +13,7 @@ It can be enabled, if compiled into your kernel, by echoing 1 to
  * KSM built into your kernel. It does not have to be enabled, but the stats
  will be less than useful if it isn't:-)
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

@@ -6,6 +6,7 @@ Collect zookeeper stats. ( Modified from memcached collector )
 #### Dependencies
 
  * subprocess
+ * Zookeeper 'mntr' command (zookeeper version => 3.4.0)
 
 #### Example Configuration
 
@@ -21,6 +22,7 @@ TO use a unix socket, set a host string like this
 ```
     hosts = /path/to/blah.sock, app-1@/path/to/bleh.sock,
 ```
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

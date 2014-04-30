@@ -9,6 +9,7 @@ Collects the number of users logged in and shells per user
 or
  * [utmp] (python-utmp on Debian and derivatives)
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

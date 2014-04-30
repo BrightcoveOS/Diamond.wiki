@@ -30,6 +30,7 @@ use it.
 <tr><td>max_backlog_multiplier</td><td>5</td><td>how many batches to store before trimming</td><td>int</td></tr>
 <tr><td>port</td><td>2003</td><td>Port</td><td>int</td></tr>
 <tr><td>proto</td><td>tcp</td><td>udp or tcp</td><td>str</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 <tr><td>timeout</td><td>15</td><td></td><td>int</td></tr>
 <tr><td>trim_backlog_multiplier</td><td>4</td><td>Trim down how many batches</td><td>int</td></tr>
 </table>

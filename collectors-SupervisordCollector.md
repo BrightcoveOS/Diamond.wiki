@@ -25,6 +25,7 @@ xmlrpc_server_protocol = unix
 xmlrpc_server_path = /var/run/supervisor.sock
 </pre>
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

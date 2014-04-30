@@ -20,6 +20,7 @@ Enable this handler
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>batch</td><td>100</td><td>How many to store before sending to the graphite server</td><td>int</td></tr>
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 <tr><td>url</td><td>http://localhost/blah/blah/blah</td><td>Fully qualified url to send metrics to</td><td>str</td></tr>
 </table>
 

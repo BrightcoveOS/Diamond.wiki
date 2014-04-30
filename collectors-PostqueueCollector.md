@@ -7,6 +7,7 @@ Collect the emails in the postfix queue
 
  * subprocess
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

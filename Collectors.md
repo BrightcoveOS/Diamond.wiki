@@ -8,6 +8,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [CPUCollector](collectors-CPUCollector) <sup>♦</sup>
  - [CelerymonCollector](collectors-CelerymonCollector)
  - [CephCollector](collectors-CephCollector)
+ - [CephStatsCollector](collectors-CephStatsCollector)
  - [ConnTrackCollector](collectors-ConnTrackCollector)
  - [CpuAcctCgroupCollector](collectors-CpuAcctCgroupCollector)
  - [DRBDCollector](collectors-DRBDCollector)
@@ -15,13 +16,16 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
  - [DropwizardCollector](collectors-DropwizardCollector)
  - [ElasticSearchCollector](collectors-ElasticSearchCollector)
+ - [ElbCollector](collectors-ElbCollector)
  - [EntropyStatCollector](collectors-EntropyStatCollector) <sup>♦</sup>
  - [ExampleCollector](collectors-ExampleCollector)
  - [EximCollector](collectors-EximCollector)
  - [FilesCollector](collectors-FilesCollector)
  - [FilestatCollector](collectors-FilestatCollector)
+ - [FlumeCollector](collectors-FlumeCollector)
  - [GridEngineCollector](collectors-GridEngineCollector)
  - [HAProxyCollector](collectors-HAProxyCollector)
+ - [HTTPJSONCollector](collectors-HTTPJSONCollector)
  - [HadoopCollector](collectors-HadoopCollector)
  - [HttpdCollector](collectors-HttpdCollector)
  - [IODriveSNMPCollector](collectors-IODriveSNMPCollector)
@@ -39,6 +43,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [MemcachedCollector](collectors-MemcachedCollector)
  - [MemoryCgroupCollector](collectors-MemoryCgroupCollector)
  - [MemoryCollector](collectors-MemoryCollector) <sup>♦</sup>
+ - [MemoryDockerCollector](collectors-MemoryDockerCollector)
  - [MongoDBCollector](collectors-MongoDBCollector)
  - [MonitCollector](collectors-MonitCollector)
  - [MountStatsCollector](collectors-MountStatsCollector) <sup>♦</sup>
@@ -79,13 +84,14 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SidekiqWebCollector](collectors-SidekiqWebCollector)
  - [SlabInfoCollector](collectors-SlabInfoCollector)
  - [SmartCollector](collectors-SmartCollector)
- - [SockstatCollector](collectors-SockstatCollector) <sup>♦</sup>
+ - [SockstatCollector](collectors-SockstatCollector)
  - [SoftInterruptCollector](collectors-SoftInterruptCollector)
  - [SqsCollector](collectors-SqsCollector)
  - [SquidCollector](collectors-SquidCollector)
  - [StatsCollector](collectors-StatsCollector)
  - [SupervisordCollector](collectors-SupervisordCollector)
  - [TCPCollector](collectors-TCPCollector)
+ - [TokuMXCollector](collectors-TokuMXCollector)
  - [UDPCollector](collectors-UDPCollector)
  - [UPSCollector](collectors-UPSCollector)
  - [UnboundCollector](collectors-UnboundCollector)

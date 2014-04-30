@@ -18,6 +18,7 @@ Uses /proc/mounts and os.statvfs() to get disk space usage
     # exclude everything that includes the letter 'm'
     exclude_filters = m,
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

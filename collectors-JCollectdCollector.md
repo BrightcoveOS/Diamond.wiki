@@ -20,6 +20,7 @@ See https://github.com/emicklei/jcollectd for an up-to-date jcollect fork.
 
  * jcollectd sending metrics
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

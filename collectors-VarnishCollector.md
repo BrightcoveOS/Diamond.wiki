@@ -7,6 +7,7 @@ VarnishCollector grabs stats from Varnish and submits them the Graphite
 
  * /usr/bin/varnishstat
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

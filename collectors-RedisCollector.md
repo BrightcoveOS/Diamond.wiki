@@ -35,6 +35,7 @@ the metric key. When using the multi-instance mode, the nick will be used.
 If not specified the port will be used.
 
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

@@ -58,6 +58,7 @@ class.  For example, a collector called
 *examplecollector.ExampleCollector* could have its configuration file placed in
 /etc/diamond/collectors/ExampleCollector.cfg.
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

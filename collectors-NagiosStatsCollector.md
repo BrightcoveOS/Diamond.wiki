@@ -7,6 +7,7 @@ Shells out to get nagios statistics, which may or may not require sudo access
 
  * /usr/sbin/nagios3stats
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

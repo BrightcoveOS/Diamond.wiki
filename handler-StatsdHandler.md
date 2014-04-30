@@ -19,13 +19,6 @@ Enable this handler
 
 #### Notes
 
-If your system has both
-[python-statsd](http://pypi.python.org/pypi/python-statsd/)
-and [statsd](http://pypi.python.org/pypi/statsd/) installed, you might
-experience failues after python updates or pip updates that change the order of
-importing. We recommend that you only have
-[python-statsd](http://pypi.python.org/pypi/python-statsd/)
-installed on your system if you are using this handler.
 
 The handler file is named an odd stats_d.py because of an import issue with
 having the python library called statsd and this handler's module being called
@@ -39,6 +32,7 @@ of this handler.
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>host</td><td></td><td></td><td>str</td></tr>
 <tr><td>port</td><td>1234</td><td></td><td>int</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 </table>
 
 ### This file was generated from the python source

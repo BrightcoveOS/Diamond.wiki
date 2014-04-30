@@ -15,6 +15,7 @@ against: sensors version 3.1.2 with libsensors version 3.1.2
 
  * [PySensors](http://pypi.python.org/pypi/PySensors/)
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

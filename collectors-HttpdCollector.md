@@ -9,6 +9,7 @@ Collect stats from Apache HTTPD server using mod_status
  * httplib
  * urlparse
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
@@ -24,15 +25,31 @@ Collect stats from Apache HTTPD server using mod_status
 servers.hostname.httpd.nickname1.BusyWorkers 9
 servers.hostname.httpd.nickname1.BytesPerReq 5418
 servers.hostname.httpd.nickname1.BytesPerSec 165
+servers.hostname.httpd.nickname1.CleanupWorkers 0
+servers.hostname.httpd.nickname1.ClosingWorkers 0
+servers.hostname.httpd.nickname1.DnsWorkers 0
+servers.hostname.httpd.nickname1.FinishingWorkers 0
 servers.hostname.httpd.nickname1.IdleWorkers 0
+servers.hostname.httpd.nickname1.KeepaliveWorkers 7
+servers.hostname.httpd.nickname1.LoggingWorkers 0
+servers.hostname.httpd.nickname1.ReadingWorkers 1
 servers.hostname.httpd.nickname1.ReqPerSec 0
 servers.hostname.httpd.nickname1.TotalAccesses 8314
+servers.hostname.httpd.nickname1.WritingWorkers 1
 servers.hostname.httpd.nickname2.BusyWorkers 9
 servers.hostname.httpd.nickname2.BytesPerReq 5418
 servers.hostname.httpd.nickname2.BytesPerSec 165
+servers.hostname.httpd.nickname2.CleanupWorkers 0
+servers.hostname.httpd.nickname2.ClosingWorkers 0
+servers.hostname.httpd.nickname2.DnsWorkers 0
+servers.hostname.httpd.nickname2.FinishingWorkers 0
 servers.hostname.httpd.nickname2.IdleWorkers 0
+servers.hostname.httpd.nickname2.KeepaliveWorkers 7
+servers.hostname.httpd.nickname2.LoggingWorkers 0
+servers.hostname.httpd.nickname2.ReadingWorkers 1
 servers.hostname.httpd.nickname2.ReqPerSec 0
 servers.hostname.httpd.nickname2.TotalAccesses 8314
+servers.hostname.httpd.nickname2.WritingWorkers 1
 ```
 
 ### This file was generated from the python source

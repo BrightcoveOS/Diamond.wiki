@@ -7,6 +7,7 @@ This class collects data from NUT, a UPS interface for linux.
 
  * nut/upsc to be installed, configured and running.
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

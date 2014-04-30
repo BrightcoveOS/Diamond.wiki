@@ -6,6 +6,7 @@ The CpuAcctCGroupCollector collects CPU Acct metric for cgroups
 #### Dependencies
 
 /sys/fs/cgroup/cpuacct/cpuacct.stat
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

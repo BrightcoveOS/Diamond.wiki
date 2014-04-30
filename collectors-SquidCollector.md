@@ -5,6 +5,7 @@ Collects data from squid servers
 
 #### Dependencies
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

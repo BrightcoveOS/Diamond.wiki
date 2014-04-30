@@ -10,6 +10,7 @@ with server hardware but usually not available in consumer hardware.
 
  * [ipmitool](http://openipmi.sourceforge.net/)
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

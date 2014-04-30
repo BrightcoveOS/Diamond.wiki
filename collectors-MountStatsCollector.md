@@ -11,6 +11,7 @@ existing disk check collectors.
 
  * /proc/self/mountstats
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

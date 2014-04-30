@@ -11,6 +11,7 @@ as memory is allocated to Buffers and Cache as well. See
 
 * /proc/meminfo or psutil
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

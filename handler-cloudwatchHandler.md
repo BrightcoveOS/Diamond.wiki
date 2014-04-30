@@ -42,6 +42,7 @@ unit = None
 <tr><td>name</td><td>Avg01</td><td></td><td>str</td></tr>
 <tr><td>namespace</td><td>MachineLoad</td><td></td><td>str</td></tr>
 <tr><td>region</td><td>us-east-1</td><td></td><td>str</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 <tr><td>unit</td><td>None</td><td></td><td>str</td></tr>
 </table>
 

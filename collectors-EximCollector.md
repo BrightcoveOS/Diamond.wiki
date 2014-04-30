@@ -7,6 +7,7 @@ Shells out to get the exim queue length
 
  * /usr/sbin/exim
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

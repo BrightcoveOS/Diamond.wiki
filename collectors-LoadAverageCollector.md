@@ -7,6 +7,7 @@ Uses /proc/loadavg to collect data on load average
 
  * /proc/loadavg
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
@@ -19,9 +20,9 @@ Uses /proc/loadavg to collect data on load average
 #### Example Output
 
 ```
-servers.hostname.loadavg.01 (0.0, 2)
-servers.hostname.loadavg.05 (0.32, 2)
-servers.hostname.loadavg.15 (0.56, 2)
+servers.hostname.loadavg.01 (0.12, 2)
+servers.hostname.loadavg.05 (0.23, 2)
+servers.hostname.loadavg.15 (0.34, 2)
 servers.hostname.loadavg.processes_running 1
 servers.hostname.loadavg.processes_total 235
 ```

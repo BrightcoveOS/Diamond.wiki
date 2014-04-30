@@ -1,6 +1,7 @@
 NetAppCollector
 =====
-None#### Options - [Generic Options](Configuration)
+None
+#### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>

@@ -6,6 +6,7 @@ The S3BucketCollector collects bucket size using boto
 #### Dependencies
 
   * boto (https://github.com/boto/boto)
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

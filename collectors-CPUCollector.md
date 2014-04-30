@@ -7,6 +7,7 @@ The CPUCollector collects CPU utilization metric using /proc/stat.
 
  * /proc/stat
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

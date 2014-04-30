@@ -11,6 +11,7 @@ swap  - # of bytes of swap usage
 #### Dependencies
 
 /sys/fs/cgroup/memory/memory.stat
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

@@ -7,6 +7,7 @@ Uses libvirt to harvest per KVM instance stats
 
  * python-libvirt, xml
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

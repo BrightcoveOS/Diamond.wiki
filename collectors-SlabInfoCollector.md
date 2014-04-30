@@ -8,6 +8,7 @@ The SlabInfoCollector collects metrics on process stats from
 
  * /proc/slabinfo
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

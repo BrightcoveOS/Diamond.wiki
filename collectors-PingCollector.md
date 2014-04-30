@@ -31,6 +31,7 @@ for your targets in pairs like:
 
 We extract out the key after target_ and use it in the graphite node we push.
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

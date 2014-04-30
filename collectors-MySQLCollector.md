@@ -6,7 +6,7 @@ MySQLCollector
 
  * Normal usage
 ```
-GRANT SELECT, REPLICATION CLIENT on *.* TO 'user'@'hostname' IDENTIFIED BY
+GRANT REPLICATION CLIENT on *.* TO 'user'@'hostname' IDENTIFIED BY
 'password';
 ```
 
@@ -26,12 +26,13 @@ GRANT PROCESS ON *.* TO 'user'@'hostname' IDENTIFIED BY
 
  * MySQLdb
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
-<tr><td>hosts</td><td>,</td><td>List of hosts to collect from. Format is yourusername:yourpassword@host:port/db[/nickname]</td><td>list</td></tr>
+<tr><td>hosts</td><td>,</td><td>List of hosts to collect from. Format is yourusername:yourpassword@host:port/db[/nickname]use db "None" to avoid connecting to a particular db</td><td>list</td></tr>
 <tr><td>innodb</td><td>False</td><td>Collect SHOW ENGINE INNODB STATUS</td><td>bool</td></tr>
 <tr><td>master</td><td>False</td><td>Collect SHOW MASTER STATUS</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>

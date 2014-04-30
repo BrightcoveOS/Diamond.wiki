@@ -22,6 +22,7 @@ host = my_host
 port = 161
 community = mycommunitystring
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

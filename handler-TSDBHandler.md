@@ -41,6 +41,7 @@ yourself.
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>host</td><td></td><td></td><td>str</td></tr>
 <tr><td>port</td><td>1234</td><td></td><td>int</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 <tr><td>tags</td><td></td><td></td><td>str</td></tr>
 <tr><td>timeout</td><td>5</td><td></td><td>int</td></tr>
 </table>

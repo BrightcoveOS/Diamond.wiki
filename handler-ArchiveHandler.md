@@ -10,6 +10,7 @@ every night and remove after 7 days.
 <tr><td>encoding</td><td>None</td><td></td><td>NoneType</td></tr>
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>log_file</td><td></td><td>Path to the logfile</td><td>str</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 </table>
 
 ### This file was generated from the python source

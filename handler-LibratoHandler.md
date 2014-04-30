@@ -38,6 +38,7 @@ Enable this handler
 <tr><td>include_filters</td><td>^.*,</td><td></td><td>list</td></tr>
 <tr><td>queue_max_interval</td><td>60</td><td></td><td>int</td></tr>
 <tr><td>queue_max_size</td><td>300</td><td></td><td>int</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 <tr><td>user</td><td></td><td></td><td>str</td></tr>
 </table>
 

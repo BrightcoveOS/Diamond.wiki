@@ -7,6 +7,7 @@ Uses /sys/fs/vmsfs to collect host-global data on VMS memory usage
 
  * /sys/fs/vmsfs <- vmsfs package, vmsfs mounted
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

@@ -12,6 +12,7 @@ Openstack swift collector.
  * swift commandline tool (for container_metrics)
 
 both of these should come installed with swift
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

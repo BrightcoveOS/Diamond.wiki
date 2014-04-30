@@ -8,6 +8,7 @@ Collects stats from bind 9.5's statistics server
  * [bind 9.5](http://www.isc.org/software/bind/new-features/9.5)
     configured with libxml2 and statistics-channels
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

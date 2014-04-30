@@ -11,6 +11,7 @@ phusion_passenger_cpu, total_apache_memory, total_passenger_mem, total_nginx_mem
 
  * passenger-memory-stats
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

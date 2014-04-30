@@ -6,6 +6,7 @@ Gather HTTP Response code and Duration of HTTP request
 #### Dependencies
   * urllib2
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

@@ -8,6 +8,7 @@ Output the collected values to RabitMQ pub/sub channel
 <tr><td>get_default_config_help</td><td></td><td>get_default_config_help</td><td></td></tr>
 <tr><td>rmq_exchange</td><td>diamond</td><td></td><td>str</td></tr>
 <tr><td>server</td><td>127.0.0.1</td><td></td><td>str</td></tr>
+<tr><td>server_error_interval</td><td>120</td><td>How frequently to send repeated server errors</td><td>int</td></tr>
 </table>
 
 ### This file was generated from the python source

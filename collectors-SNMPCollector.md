@@ -7,6 +7,7 @@ SNMPCollector is a special collector for collecting data from using SNMP
 
  * pysnmp
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

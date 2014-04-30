@@ -7,6 +7,7 @@ Uses /proc/vmstat to collect data on virtual memory manager
 
  * /proc/vmstat
 
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
