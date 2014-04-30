@@ -86,6 +86,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SmartCollector](collectors-SmartCollector)
  - [SockstatCollector](collectors-SockstatCollector)
  - [SoftInterruptCollector](collectors-SoftInterruptCollector)
+ - [SolrCollector](collectors-SolrCollector)
  - [SqsCollector](collectors-SqsCollector)
  - [SquidCollector](collectors-SquidCollector)
  - [StatsCollector](collectors-StatsCollector)

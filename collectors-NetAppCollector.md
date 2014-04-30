@@ -1,6 +1,37 @@
 NetAppCollector
 =====
-None
+
+The NetAppCollector collects metric from a NetApp installation using the
+NetApp Manageability SDK. This allows access to many metrics not available
+via SNMP.
+
+For this to work you'll the SDK available on the system.
+This module has been developed using v5.0 of the SDK.
+As of writing the SDK can be found at
+https://communities.netapp.com/docs/DOC-1152
+
+You'll also need to specify which NetApp instances the collecter should
+get data from.
+
+Example NetAppCollector.conf:
+```
+    enabled = True
+    path_prefix = netapp
+
+    [devices]
+
+    [[na_filer]]
+    ip = 123.123.123.123
+    user = root
+    password = strongpassword
+
+````
+
+The primary source for documentation about the API has been
+"NetApp unified storage performance management using open interfaces"
+https://communities.netapp.com/docs/DOC-1044
+
+
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
