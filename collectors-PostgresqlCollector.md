@@ -18,6 +18,7 @@ Collect metrics from postgresql
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 <tr><td>metrics</td><td>,</td><td>List of enabled metrics to collect</td><td>list</td></tr>
 <tr><td>password</td><td>postgres</td><td>Password</td><td>str</td></tr>
+<tr><td>pg_version</td><td>9.2</td><td>The version of postgres that you'll be monitoring eg in format 9.2</td><td>float</td></tr>
 <tr><td>port</td><td>5432</td><td>Port number</td><td>int</td></tr>
 <tr><td>underscore</td><td>False</td><td>Convert _ to .</td><td>bool</td></tr>
 <tr><td>user</td><td>postgres</td><td>Username</td><td>str</td></tr>
