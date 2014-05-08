@@ -113,4 +113,4 @@ diamond-setup -C HttpdCollector
 
 You can add more settings for the Collector in the same file.
 
-Make sure to restart diamond deamon and wait at least 3 collection cycles.
+Make sure to restart diamond daemon and wait at least 3 collection cycles.
