@@ -43,6 +43,7 @@ with the following options in diamond.conf:
     handlers_config_path = /tmp/diamond/handlers/
     collectors_path = /tmp/diamond/collectors/
     collectors_config_path = /tmp/diamond/collectors/
+    collectors_reload_interval = 3600
 
     [handlers]
 
