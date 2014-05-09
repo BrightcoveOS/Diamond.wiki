@@ -34,14 +34,31 @@ For testing collectors, create a directory (example below for /tmp/diamond)
 containing your new collector(s), their .conf files, and a copy of diamond.conf
 with the following options in diamond.conf:
 
+    [server]
+
+    user = root
+    group = root
+
     handlers = diamond.handler.archive.ArchiveHandler
-    collectors_path = /tmp/diamond
-    collectors_config_path = /tmp/diamond
+    handlers_config_path = /tmp/diamond/handlers/
+    collectors_path = /tmp/diamond/collectors/
+    collectors_config_path = /tmp/diamond/collectors/
+
+    [handlers]
+
+    [[default]]
+
+    [[ArchiveHandler]]
     log_file = /dev/stdout
+
+    [collectors]
+
+    [[default]]
+
 
 and then run diamond in foreground mode:
 
-    # diamond -f -l --skip-pidfile -c /tmp/diamond/diamond.conf
+    # diamond -f -l --skip-pidfile -c /tmp/diamond/diamond.conf -r ExampleCollector
 
 Diamond supports dynamic addition of collectors. Its configured to scan for new
 collectors on a regular interval (configured in diamond.cfg).
