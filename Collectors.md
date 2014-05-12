@@ -44,6 +44,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [MemoryCgroupCollector](collectors-MemoryCgroupCollector)
  - [MemoryCollector](collectors-MemoryCollector) <sup>♦</sup>
  - [MemoryDockerCollector](collectors-MemoryDockerCollector)
+ - [MemoryLxcCollector](collectors-MemoryLxcCollector)
  - [MongoDBCollector](collectors-MongoDBCollector)
  - [MonitCollector](collectors-MonitCollector)
  - [MountStatsCollector](collectors-MountStatsCollector) <sup>♦</sup>

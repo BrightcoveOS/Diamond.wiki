@@ -5,7 +5,8 @@ The CpuAcctCGroupCollector collects CPU Acct metric for cgroups
 
 #### Dependencies
 
-/sys/fs/cgroup/cpuacct/cpuacct.stat
+A mounted cgroup fs. Defaults to /sys/fs/cgroup/cpuacct/
+
 
 #### Options - [Generic Options](Configuration)
 
@@ -13,6 +14,8 @@ The CpuAcctCGroupCollector collects CPU Acct metric for cgroups
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>path</td><td>/sys/fs/cgroup/cpuacct/</td><td>Directory path to where cpuacct is located,<br>
+defaults to /sys/fs/cgroup/cpuacct/. Redhat/CentOS/SL use /cgroup</td><td>str</td></tr>
 </table>
 
 #### Example Output

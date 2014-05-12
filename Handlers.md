@@ -1,6 +1,7 @@
 ## Handlers
 
  - [ArchiveHandler](handler-ArchiveHandler)
+ - [DatadogHandler](handler-DatadogHandler)
  - [GmetricHandler](handler-GmetricHandler)
  - [GraphiteHandler](handler-GraphiteHandler)
  - [GraphitePickleHandler](handler-GraphitePickleHandler)

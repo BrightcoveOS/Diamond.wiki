@@ -5,7 +5,11 @@ The PasengerCollector collects CPU and memory utilization of apache, nginx
 and passenger processes.
 
 Four key attributes to be published:
-phusion_passenger_cpu, total_apache_memory, total_passenger_mem, total_nginx_mem
+
+ * phusion_passenger_cpu
+ * total_apache_memory
+ * total_passenger_memory
+ * total_nginx_memory
 
 #### Dependencies
 
