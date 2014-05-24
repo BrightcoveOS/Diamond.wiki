@@ -17,4 +17,4 @@ it features an API for implementing custom collectors for gathering metrics from
 
 ## [Coding Standards](wiki/CodingStandards)
 
-## [Contributors](https://github.com/BrightcoveOS/Diamond/graphs/contributors)
+## [Contributors](https://github.com/python-diamond/Diamond/graphs/contributors)
