@@ -36,3 +36,18 @@ diamond -f -l
 ```
 
 For detailed description and example please take a look at the example collector in the Collectors Directory.
+
+Please note that not all collectors will be added to the `PYTHONPATH`, depending on configuration, so if you
+need to import another collector in your code, please add it to the path yourself:
+
+```
+# example: add the proc collector to the path
+sys.path.insert(0, '/path/to/diamond/collectors/proc')
+```
+
+If your collector is installed with the rest of the diamond collectors, you should do this:
+
+```
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(__file__)),
+                                'proc'))
+```
