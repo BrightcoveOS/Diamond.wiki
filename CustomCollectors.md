@@ -26,7 +26,7 @@ To run this collector in test mode you can invoke the diamond server with the
 -r option and specify the collector path.
 
 ```
-diamond -f -r path/to/ExampleCollector.py -c conf/diamond.conf.example
+diamond -f -r full/path/to/ExampleCollector.py -c conf/diamond.conf.example
 ```
 
 running diamond in the foreground (-f) while logging to stdout (-l) is a good way to quickly see if a custom collector is unable to load.
