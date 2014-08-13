@@ -1,8 +1,8 @@
 Configuration
 =====
 
-If you've installed diamond via a package, a example configuration file is /etc/diamond/diamond.cfg.example.
-Please copy this to /etc/diamond/diamond.cfg and configure at will. By default, diamond
+If you've installed diamond via a package, a example configuration file is /etc/diamond/diamond.conf.example.
+Please copy this to /etc/diamond/diamond.conf and configure at will. By default, diamond
 will push to a graphite server host "graphite". You should probably change this to point to your own graphite server.
 
 Other configuration should not be necessary.
@@ -13,7 +13,7 @@ By default diamond publishes metrics using the following form:
 
 You can override the "systems" portion of the metric path by changing the "path_prefix" setting in the configuration file.
 
-Configuration is handled via diamond.cfg and collector specific files in /etc/diamond/collectors/ by default. Each collector's defaults are overridden by /etc/diamond.cfg and then by the specific collector config file, so if you want to make a change to all the collectors, please edit the default collector section in diamond.cfg. If you want to change a specific collector, please edit the specific collector config in /etc/diamond/collectors/.
+Configuration is handled via diamond.conf and collector specific files in /etc/diamond/collectors/ by default. Each collector's defaults are overridden by /etc/diamond.conf and then by the specific collector config file, so if you want to make a change to all the collectors, please edit the default collector section in diamond.conf. If you want to change a specific collector, please edit the specific collector config in /etc/diamond/collectors/.
 
 We also have diamond-setup. It will walk you though setting up diamond and it's collectors. It will display information about the collector, ask you to enable or disable it, and any collector specfic settings it might have. This should be a easy way for one to setup and run diamond.
 
