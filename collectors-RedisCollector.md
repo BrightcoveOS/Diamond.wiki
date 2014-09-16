@@ -47,6 +47,8 @@ If not specified the port will be used.
 <tr><td>host</td><td>localhost</td><td>Hostname to collect from</td><td>str</td></tr>
 <tr><td>instances</td><td>,</td><td>Redis addresses, comma separated, syntax: nick1@host:port, nick2@:port or nick3@host</td><td>list</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>port</td><td>6379</td><td>Port number to collect from</td><td>int</td></tr>
 <tr><td>timeout</td><td>5</td><td>Socket timeout</td><td>int</td></tr>
 </table>
@@ -54,27 +56,7 @@ If not specified the port will be used.
 #### Example Output
 
 ```
-servers.hostname.redis.6379.clients.blocked 8
-servers.hostname.redis.6379.clients.connected 100
-servers.hostname.redis.6379.clients.longest_output_list 0
-servers.hostname.redis.6379.cpu.parent.sys 0.05
-servers.hostname.redis.6379.cpu.parent.user 0.09
-servers.hostname.redis.6379.keys.evicted 0
-servers.hostname.redis.6379.keys.expired 0
-servers.hostname.redis.6379.keyspace.hits 5700
-servers.hostname.redis.6379.keyspace.misses 670
-servers.hostname.redis.6379.last_save.changes_since 759
-servers.hostname.redis.6379.last_save.time 51351718385
-servers.hostname.redis.6379.last_save.time_since -51351718365
-servers.hostname.redis.6379.memory.external_view 17254016
-servers.hostname.redis.6379.memory.fragmentation_ratio 0.99
-servers.hostname.redis.6379.memory.internal_view 1726144
-servers.hostname.redis.6379.process.commands_processed 19764
-servers.hostname.redis.6379.process.connections_received 18764
-servers.hostname.redis.6379.process.uptime 95732
-servers.hostname.redis.6379.pubsub.channels 1
-servers.hostname.redis.6379.pubsub.patterns 0
-servers.hostname.redis.6379.slaves.connected 2
+__EXAMPLESHERE__
 ```
 
 ### This file was generated from the python source

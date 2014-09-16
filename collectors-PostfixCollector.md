@@ -20,6 +20,8 @@ get realtime cumulative stats.
 <tr><td>host</td><td>localhost</td><td>Hostname to coonect to</td><td>str</td></tr>
 <tr><td>include_clients</td><td>True</td><td>Include client connection stats</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>port</td><td>7777</td><td>Port to connect to</td><td>int</td></tr>
 </table>
 

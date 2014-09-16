@@ -18,6 +18,8 @@ Collect the solr stats for the local node
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>host</td><td>localhost</td><td></td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>port</td><td>8983</td><td></td><td>int</td></tr>
 <tr><td>stats</td><td>jvm, core, response, query, update, cache,</td><td>Available stats: <br>
  - core (Core stats)<br>

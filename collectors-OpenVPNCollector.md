@@ -40,6 +40,8 @@ You can also specify multiple and mixed instances::
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>instances</td><td>file:///var/log/openvpn/status.log</td><td>List of instances to collect stats from</td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>timeout</td><td>10</td><td>network timeout</td><td>str</td></tr>
 </table>
 

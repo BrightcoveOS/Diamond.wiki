@@ -15,6 +15,8 @@ Collect metrics from Puppet Dashboard
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>host</td><td>localhost</td><td>Hostname to collect from</td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>path</td><td>puppetdashboard</td><td>Path to the dashboard</td><td>str</td></tr>
 <tr><td>port</td><td>5678</td><td>Port number to collect from</td><td>int</td></tr>
 </table>

@@ -11,8 +11,6 @@ You can specify an arbitrary amount of regions
 ```
     enabled = true
     interval = 60
-    # max number of delayed metrics to tolerate
-    max_delayed = 10
 
     # Optional
     access_key_id = ...
@@ -21,13 +19,16 @@ You can specify an arbitrary amount of regions
     # Optional - Available keys: region, zone, elb_name, metric_name
     format = $elb_name.$zone.$metric_name
 
-    [[regions]]
+    # Optional - list of regular expressions used to ignore ELBs
+    elbs_ignored = ^elb-a$, .*-test$, $test-.*
 
-    [us-west-1]
+    [regions]
+
+    [[us-west-1]]
     # Optional - queries all elbs if omitted
     elb_names = elb1, elb2, ...
 
-    [us-west-2]
+    [[us-west-2]]
     ...
 
 ```
@@ -43,6 +44,8 @@ You can specify an arbitrary amount of regions
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 </table>
 
 #### Example Output

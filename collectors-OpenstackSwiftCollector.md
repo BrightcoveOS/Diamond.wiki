@@ -24,6 +24,8 @@ both of these should come installed with swift
 <tr><td>enable_dispersion_report</td><td>False</td><td>gather swift-dispersion-report metrics (default False)</td><td>bool</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>password</td><td></td><td>swift auth password (for enable_container_metrics)</td><td></td></tr>
 <tr><td>user</td><td></td><td>swift auth user (for enable_container_metrics)</td><td></td></tr>
 </table>

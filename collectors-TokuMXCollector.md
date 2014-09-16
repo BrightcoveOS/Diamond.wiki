@@ -19,6 +19,8 @@ command, other values are ignored.
 <tr><td>hosts</td><td>localhost,</td><td>Array of hostname(:port) elements to get metrics fromSet an alias by prefixing host:port with alias@</td><td>list</td></tr>
 <tr><td>ignore_collections</td><td>^tmp\.mr\.</td><td>A regex of which collections to ignore. MapReduce temporary collections (tmp.mr.*) are ignored by default.</td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>network_timeout</td><td>None</td><td>Timeout for mongodb connection (in seconds). There is no timeout by default.</td><td>NoneType</td></tr>
 <tr><td>passwd</td><td>None</td><td>Password for authenticated login (optional)</td><td>NoneType</td></tr>
 <tr><td>simple</td><td>False</td><td>Only collect the same metrics as mongostat.</td><td>str</td></tr>
@@ -29,10 +31,7 @@ command, other values are ignored.
 #### Example Output
 
 ```
-servers.hostname.mongo.localhost_27017.db_keys.db_nested_key 1
-servers.hostname.mongo.localhost_27017.dbkey 2
-servers.hostname.mongo.localhost_27057.db_keys.db_nested_key 1
-servers.hostname.mongo.localhost_27057.dbkey 2
+__EXAMPLESHERE__
 ```
 
 ### This file was generated from the python source

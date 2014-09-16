@@ -17,6 +17,9 @@ Diamond collector for Hadoop metrics, see:
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 <tr><td>metrics</td><td>/var/log/hadoop/*-metrics.out,</td><td>List of paths to process metrics from</td><td>list</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
+<tr><td>truncase</td><td></td><td>Truncate the metrics files after reading them.</td><td></td></tr>
 </table>
 
 #### Example Output

@@ -17,6 +17,8 @@ using /proc/net/dev.
 <tr><td>greedy</td><td>true</td><td>Greedy match interfaces</td><td>str</td></tr>
 <tr><td>interfaces</td><td>eth, bond, em, p1p,</td><td>List of interface types to collect</td><td>list</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 </table>
 
 #### Example Output

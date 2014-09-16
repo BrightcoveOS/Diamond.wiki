@@ -53,6 +53,12 @@ restart diamond.
 
  * pysmnp
 
+#### Notes
+
+This implimentation is well suited for collecting a small number of metrics
+locally. If you want to collect a large number of remote metrics, consider
+https://github.com/GreggBzz/snmp-interface-poll as an alternative collector
+
 
 #### Options - [Generic Options](Configuration)
 
@@ -60,6 +66,8 @@ restart diamond.
 <tr><td>byte_unit</td><td>bit, byte,</td><td>Default numeric output(s)</td><td>list</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
+<tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
+<tr><td>metrics_whitelist</td><td>None</td><td>Regex to match metrics to transmit. Mutually exclusive with metrics_blacklist</td><td>NoneType</td></tr>
 <tr><td>retries</td><td>3</td><td>Number of times to retry before bailing</td><td>int</td></tr>
 <tr><td>timeout</td><td>5</td><td>Seconds before timing out the snmp connection</td><td>int</td></tr>
 </table>
