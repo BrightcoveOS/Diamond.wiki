@@ -23,7 +23,7 @@ Debian Squeeze / Ubuntu Precise
 
 - sudo apt-get install make pbuilder python-mock python-configobj python-support cdbs
 - make builddeb
-- sudo dpkg -i build/diamond_3.0.2_all.deb
+- sudo dpkg -i build/diamond_3.5.8_all.deb
 - sudo cp /etc/diamond/diamond.conf.example /etc/diamond/diamond.conf
 - edit /etc/diamond/diamond.conf
 - sudo /etc/init.d/diamond start
