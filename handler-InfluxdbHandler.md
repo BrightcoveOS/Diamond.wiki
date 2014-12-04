@@ -16,7 +16,7 @@ v1.2 : added a timer to delay influxdb writing in case of failure
 
 - enable it in `diamond.conf` :
 
-handlers = diamond.handler.influxdbHandler.InfluxdbHandler
+```handlers = diamond.handler.influxdbHandler.InfluxdbHandler```
 
 - add config to `diamond.conf` :
 
