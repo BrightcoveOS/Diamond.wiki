@@ -22,6 +22,14 @@ GRANT PROCESS ON *.* TO 'user'@'hostname' IDENTIFIED BY
 'password';
 ```
 
+ * For innodb engine status on MariaDB 10.1+
+```
+GRANT SELECT ON performance_schema.* TO 'user'@'hostname' IDENTIFIED BY
+'password';
+```
+
+If only InnoDB data is collected, this grant is the only one needed.
+
 #### Dependencies
 
  * MySQLdb
