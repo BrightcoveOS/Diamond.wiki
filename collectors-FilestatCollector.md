@@ -20,9 +20,9 @@ Uses lsof to collect data on number of open files per user per type
     NOT collect data for any user with a uid HIGHER than the specified maximum,
     unless the user is told to be included by user_include (default = None)
 
-*** Priority Explaination ***
- This is an explainatino of the priority in which users, groups, and uid, are
-    evaluated. EXLCUDE ALWAYS OVERRULES INCLUDE within the same level (ie within
+*** Priority Explanation ***
+ This is an explanation of the priority in which users, groups, and uid, are
+    evaluated. EXCLUDE ALWAYS OVERRULES INCLUDE within the same level (ie within
     users or group)
   * user_include/exclude (top level/priority)
     * group_include/exclude (second level: if user not in user_include/exclude,
