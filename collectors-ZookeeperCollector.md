@@ -38,7 +38,22 @@ TO use a unix socket, set a host string like this
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.zookeeper.zk_outstanding_requests 0
+servers.hostname.zookeeper.zk_approximate_data_size 660647
+servers.hostname.zookeeper.zk_max_latency 370
+servers.hostname.zookeeper.zk_avg_latency 6
+servers.hostname.zookeeper.zk_watch_count 158
+servers.hostname.zookeeper.zk_num_alive_connections 10
+servers.hostname.zookeeper.zk_open_file_descriptor_count 47
+servers.hostname.zookeeper.zk_packets_sent 156612
+servers.hostname.zookeeper.zk_packets_received 156539
+servers.hostname.zookeeper.zk_min_latency 0
+servers.hostname.zookeeper.zk_ephemerals_count 80
+servers.hostname.zookeeper.zk_znode_count 7890
+servers.hostname.zookeeper.zk_max_file_descriptor_count 4096
+servers.hostname.zookeeper.zk_followers 4                      - only exposed by the Leader
+servers.hostname.zookeeper.zk_pending_syncs 0                  - only exposed by the Leader
+servers.hostname.zookeeper.zk_synced_followers 4               - only exposed by the Leader
 ```
 
 ### This file was generated from the python source
