@@ -158,7 +158,7 @@ transition to the LISTEN state from the SYN-RCVD state.</td></tr>
 direct transition to the CLOSED state from either the ESTABLISHED state or the
 CLOSE-WAIT state.</td></tr>
 <tr><td>CurrEstab</td><td>The number of TCP connections for which the current
-state is either ESTABLISHED or CLOSE- WAIT.</td></tr>
+state is either ESTABLISHED or CLOSE-WAIT.</td></tr>
 <tr><td>InSegs</td><td>The total number of segments received, including those
 received in error. This count includes segments received on currently
 established connections.</td></tr>
